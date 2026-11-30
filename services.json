@@ -34735,9 +34735,12 @@
             "main_description": false,
             "service_id": 10195,
             "title": "Research permits, Education division",
-            "description_short": "The Education Division requires a permit for all research projects, theses and reports that gather or process data regarding the Division's clients, pupils, students or personnel, regardless of the method used to obtain the data.",
-            "description_long": "Apply for a research permit using the form, PDF. Submit the application along with its annexes electronically helsinki.kirjaamo@hel.fi , or in paper form to the City of Helsinki Registry Office.\n\n\nCity of Helsinki, Registry Office, Education Division\nP.O. Box 10, 00099 City of Helsinki\nVisiting address: City Hall, Pohjoisesplanadi 11- 13, 00170 Helsinki\nhelsinki.kirjaamo@hel.fi",
+            "description_short": "The Education Division processes research permits regarding the units or data of the Division's units.",
+            "description_long": "The Education Division requires a permit for all research projects, theses and reports that gather or process data regarding the Division's clients, pupils, students or personnel, regardless of the method used to obtain the data.\n\nA permit is also required for functional research projects and development projects that generate a research report. Anonymous data collection (e.g. surveys) also require a research permit.\n\nStaff members of the Division must also apply for a permit if they do not conduct research as part of their work duties, but as part of the their studies, for example.",
+            "availability_summary": "You can apply for a research permit all year round. Applications are not processed in July when the office is closed.",
+            "prerequisites": "By signing the research permit application, you undertake\n\n- not to disclose any confidential data obtained in connection with the research\n- to familiarise yourself with the requirements set out in legislation\n- to be responsible for the legal processing of data.",
             "information": "Additional information on the Education Division's research permit process is available at kasko.tutkimusluvat@hel.fi \nAs a rule, e-mail enquiries are answered withing 48 hours on weekdays.\nOn-call telephone services +358 9 310 78018 Mon 13.30-15.00 PM, Thu 13.30-15.00 PM ja Fri 9-10 AM.",
+            "user_instruction": "Once you have tentatively agreed on your research with the target group of the research sample (day-care centre, school or educational institution), apply for a research permit using the electronic application form. Please complete the form in one session, as it cannot be saved as a draft.",
             "provided_languages": [
                 "fi",
                 "sv"
@@ -34758,11 +34761,14 @@
             "links": [
                 {
                     "type": "INTERNET",
-                    "title": "Research related to the Education Division",
-                    "url": "https:\/\/www.hel.fi\/en\/decision-making\/information-on-helsinki\/data-protection-and-information-management\/research-permits\/research-related-to-the-education-division"
+                    "title": "The electronic application form",
+                    "url": "https:\/\/lomake.hel.fi\/tutkimuslupahakemus_kasko"
                 }
             ],
             "availabilities": [
+                {
+                    "availability_string": "You can apply for a research permit all year round. Applications are not processed in July when the office is closed."
+                }
             ],
             "unit_ids": [
                 53424
@@ -34773,10 +34779,12 @@
             "main_description": false,
             "service_id": 10195,
             "title": "Forskningstillstånd, fostrans- och utbildningssektorn",
-            "description_short": "Inom fostrans- och utbildningssektorn krävs ett forskningstillstånd för alla forskningsstudier, lärdomsprov och utredningar där man samlar in eller behandlar uppgifter om sektorns klienter, elever, studerande eller personal vid, oavsett hur materialet skaffas.",
-            "description_long": "Innan du ansöker om forskningstillstånd, kontakta i förväg det daghem, den skola eller den läroanstalt där du vill genomföra forskningsstudien. Kom preliminärt överens om genomförandet av forskningsstudien med föreståndaren\/rektorn. \n\nSkicka ansökan jämte bilagor till Helsingfors stads registratorskontor elektroniskt (helsinki.kirjaamo@hel.fi ) eller i pappersform:\n\nForskningstillstånd ansökningsblanketten, pdf\nHelsingfors stad, Registratorskontor, sektorn för fostran och utbildning\nPB 10, 00099 Helsingfors stad\nBesöksadress: Stadshuset, Norra Esplanaden 11-13, 00170 Helsingfors\nhelsinki.kirjaamo@hel.fi",
+            "description_short": "Fostrans- och utbildningssektorn hanterar forskningstillstånd som gäller sektorns enheter eller material.",
+            "description_long": "Inom fostrans- och utbildningssektorn krävs ett forskningstillstånd för alla forskningsstudier, lärdomsprov och utredningar där man samlar in eller behandlar uppgifter om sektorns klienter, elever, studerande eller personal vid, oavsett hur materialet skaffas.\n\nTillstånd krävs även för funktionella forsknings- och utvecklingsprojekt som resulterar i en forskningsrapport. Forskningstillstånd krävs även för datainsamling (t.ex. enkätundersökningar) som genomförs anonymt.\n\nÄven anställda inom sektorn ska ansöka om forskningstillstånd, om forskningen inte bedrivs i tjänsten eller som en del av arbetsuppgifterna, utan till exempel som en del av personens studier.",
+            "availability_summary": "Du kan ansöka om forskningstillstånd året runt. Ansökningar kommer inte att behandlas i juli när kontoret är stängt.",
             "prerequisites": "Genom att underteckna ansökan om forskningstillstånd förbinder du dig till att\n- hemlighålla konfidentiella uppgifter som erhållits i samband med forskningen\n- sätta dig in i de krav som lagstiftningen ställer\n- ansvara för att behandlingen av uppgifter är laglig.",
             "information": "Mer information om processen för forskningstillstånd inom sektorn för fostran och utbildning fås på adressen: kasko.tutkimusluvat@hel.fi",
+            "user_instruction": "När du har preliminärt kommit överens om forskningsstudien med den förskola, skola eller läroanstalt där du ska genomföra forskningsstudien ska du ansöka om forskningstillstånd med en elektronisk ansökningsblankett.",
             "provided_languages": [
                 "fi",
                 "sv"
@@ -34802,6 +34810,9 @@
                 }
             ],
             "availabilities": [
+                {
+                    "availability_string": "Du kan ansöka om forskningstillstånd året runt. Ansökningar kommer inte att behandlas i juli när kontoret är stängt."
+                }
             ],
             "unit_ids": [
                 53424
@@ -103485,7 +103496,6 @@
                 53275,
                 53895,
                 53900,
-                58316,
                 58685,
                 61591,
                 61593,
@@ -103493,7 +103503,6 @@
                 61597,
                 61599,
                 63611,
-                63614,
                 63616,
                 63617,
                 63618,
@@ -103604,7 +103613,6 @@
                 53275,
                 53895,
                 53900,
-                58316,
                 58685,
                 61591,
                 61593,
@@ -103612,7 +103620,6 @@
                 61597,
                 61599,
                 63611,
-                63614,
                 63616,
                 63617,
                 63618,
@@ -103723,7 +103730,6 @@
                 53275,
                 53895,
                 53900,
-                58316,
                 58685,
                 61591,
                 61593,
@@ -103731,7 +103737,6 @@
                 61597,
                 61599,
                 63611,
-                63614,
                 63616,
                 63617,
                 63618,
@@ -136787,12 +136792,6 @@
             "availabilities": [
             ],
             "unit_ids": [
-                71757,
-                71758,
-                71760,
-                71761,
-                71762,
-                71764
             ]
         },
         "en": {
@@ -136826,12 +136825,6 @@
             "availabilities": [
             ],
             "unit_ids": [
-                71757,
-                71758,
-                71760,
-                71761,
-                71762,
-                71764
             ]
         },
         "sv": {
@@ -136865,12 +136858,6 @@
             "availabilities": [
             ],
             "unit_ids": [
-                71757,
-                71758,
-                71760,
-                71761,
-                71762,
-                71764
             ]
         }
     },

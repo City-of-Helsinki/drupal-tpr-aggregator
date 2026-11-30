@@ -76897,7 +76897,7 @@
             "service_id": 10195,
             "type": "PERMISSION",
             "name": "Tutkimuslupahakemus, asiointipalvelu",
-            "description": "Tutkimuslupaa haetaan sähköisellä lomakkeella.",
+            "description": "Hae tutkimuslupaa sähköisellä lomakkeella.",
             "process_description": "Täytä sähköinen hakulomake ja lähetä se. \n\nHelsingin kaupungin kirjaamo vastaanottaa tutkimuslupahakemukset, minkä jälkeen ne ohjautuvat kasvatuksen ja koulutuksen toimialan tutkimuslupavalmistelijalle. \n\nSaat tutkimuslupapäätöksen sähköpostitse, postitse tai Suomi.fi-palveluun.\n",
             "processing_time": "Tutkimuslupahakemuksen käsittelyaika on pääsääntöisesti 2 viikkoa - 4 viikkoa. Puutteellisesti täytetyt hakemukset viivästyttävät käsittelyä.",
             "expiration_time": "Hakemus on voimassa kunnes päätös on tehty.",
@@ -76933,7 +76933,7 @@
                     "type_string": "Tulostettavat lomakkeet",
                     "name": "Tutkimuslupahakemus, sähköinen palvelu",
                     "prerequisites": "Sähköinen tunnistautuminen",
-                    "information": "Lomaketta ei voi tallentaa keskeneräisenä, vaan se tulee täyttää kokonaan kerralla.",
+                    "information": "Lomaketta ei voi tallentaa keskeneräisenä, joten täytä se kokonaan kerralla.",
                     "provided_languages": [
                     ],
                     "requires_authentication": false,
@@ -76969,8 +76969,8 @@
             "service_id": 10195,
             "type": "PERMISSION",
             "name": "Research permit application, e-service",
-            "description": "An online service for applying for a research permit for a study that involves the Education Sector.",
-            "process_description": "1. The application is delivered to the Education Sector. \n2. The application is processed, and a decision proposal is written. If the study covers two or more divisions of the Education Sector, the decision maker at each division shall fill in the recommendation. After this, Head of Education will state whether the application should be granted. \n3. The decision maker at the Education Sector decides on the granting of the permit. \n4. The applicant is notified of the decision through the asiointi.hel.fi service.",
+            "description": "An online service for applying for a research permit for a study that involves the Education Division.",
+            "process_description": "Apply for a research permit by submitting the electronic application form.\n\nThe City of Helsinki Register Office will forward the application to the Education Division for processing. You will receive the research permit decision by email, by post or through the Suomi.fi online service.",
             "processing_time": "Processing the permit application may take up to one month. If the application is not adequately filled or some of the necessary attachments are not delivered, the process may take longer. ",
             "expiration_time": "The application is valid until the decision is made.",
             "provided_languages": [
@@ -76999,6 +76999,7 @@
                     "type_string": "Printable form",
                     "name": "Research permit application, forms",
                     "prerequisites": "To submit the application, you are asked to identify with online banking credentials, Mobile ID or an ID card with a chip. Identification will be your online signature on the application.",
+                    "information": "You cannot save an incomplete electronic form, so please complete the entire form at once.",
                     "provided_languages": [
                     ],
                     "requires_authentication": false,
@@ -77012,8 +77013,8 @@
                         {
                             "type": "PROCESS_IMAGE",
                             "title": "Research permit application",
-                            "url": "https:\/\/www.hel.fi\/static\/liitteet-2019\/KasKo\/lomakkeet\/tutkimuslupahakemus-en.pdf",
-                            "file_format": "PDF"
+                            "url": "https:\/\/lomake.hel.fi\/tutkimuslupahakemus_kasko",
+                            "file_format": "HTML"
                         }
                     ],
                     "availabilities": [
@@ -77059,6 +77060,7 @@
                     "type_string": "Utskrivbar blankett",
                     "name": "Ansökan om forskningstillstånd, blanketter",
                     "prerequisites": "För att sända blanketten måste du identifiera dig med nätbankskoder, Mobil ID eller med ett identitetskort med chip. Identifieringen fungerar som underskrift för blanketten.",
+                    "information": "Den elektroniska blanketten kan inte sparas halvfärdig, så fyll i hela blanketten på en gång.",
                     "provided_languages": [
                     ],
                     "requires_authentication": false,
@@ -77072,8 +77074,8 @@
                         {
                             "type": "FORM",
                             "title": "Ansökan om forskningstillstånd",
-                            "url": "https:\/\/www.hel.fi\/static\/liitteet-2019\/KasKo\/lomakkeet\/tutkimuslupahakemus-sv.pdf",
-                            "file_format": "PDF"
+                            "url": "https:\/\/lomake.hel.fi\/tutkimuslupahakemus_kasko",
+                            "file_format": "HTML"
                         }
                     ],
                     "availabilities": [
