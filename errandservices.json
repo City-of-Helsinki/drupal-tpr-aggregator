@@ -10151,168 +10151,6 @@
         }
     },
     {
-        "id": 5091,
-        "fi": {
-            "id": 5091,
-            "exact_descriptions": [
-            ],
-            "service_id": 10634,
-            "type": "PERMISSION",
-            "name": "Hae rakennuslupaa tai lausuntoa",
-            "processing_time": "Rakennusluvan käsittelyaika on 99 päivää.",
-            "provided_languages": [
-                "fi",
-                "sv"
-            ],
-            "responsible_depts": [
-                "85080572-9a95-4a18-be6b-5bc306eb3d85"
-            ],
-            "target_groups": [
-                "ENTERPRISES",
-                "INDIVIDUALS"
-            ],
-            "life_events": [
-                "BUILDING_HOME"
-            ],
-            "links": [
-            ],
-            "channels": [
-                {
-                    "id": 3468,
-                    "type": "ESERVICE",
-                    "type_string": "Verkkoasiointi",
-                    "name": "Hae lupaa tai lausuntoa",
-                    "provided_languages": [
-                        "fi",
-                        "sv"
-                    ],
-                    "requires_authentication": true,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": true,
-                    "for_corporate_customer": true,
-                    "links": [
-                        {
-                            "type": "INTERNET",
-                            "title": "Siirry Lupapisteeseen",
-                            "url": "https:\/\/www.lupapiste.fi\/"
-                        }
-                    ],
-                    "availabilities": [
-                    ]
-                }
-            ]
-        },
-        "en": {
-            "id": 5091,
-            "exact_descriptions": [
-            ],
-            "service_id": 10634,
-            "type": "PERMISSION",
-            "name": "Apply for a building permit or statement",
-            "processing_time": "The processing time for a building permit is 99 days.",
-            "provided_languages": [
-                "fi",
-                "sv"
-            ],
-            "responsible_depts": [
-                "85080572-9a95-4a18-be6b-5bc306eb3d85"
-            ],
-            "target_groups": [
-                "ENTERPRISES",
-                "INDIVIDUALS"
-            ],
-            "life_events": [
-                "BUILDING_HOME"
-            ],
-            "links": [
-            ],
-            "channels": [
-                {
-                    "id": 3468,
-                    "type": "ESERVICE",
-                    "type_string": "E-services",
-                    "name": "Apply for a permit or statement",
-                    "provided_languages": [
-                        "fi",
-                        "sv"
-                    ],
-                    "requires_authentication": true,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": true,
-                    "for_corporate_customer": true,
-                    "links": [
-                        {
-                            "type": "INTERNET",
-                            "title": "Go to Lupapiste (In Finnish)",
-                            "url": "https:\/\/www.lupapiste.fi\/"
-                        }
-                    ],
-                    "availabilities": [
-                    ]
-                }
-            ]
-        },
-        "sv": {
-            "id": 5091,
-            "exact_descriptions": [
-            ],
-            "service_id": 10634,
-            "type": "PERMISSION",
-            "name": "Ansök om bygglov eller utlåtande",
-            "processing_time": "Handläggningstiden för ett bygglov är 99 dagar.",
-            "provided_languages": [
-                "fi",
-                "sv"
-            ],
-            "responsible_depts": [
-                "85080572-9a95-4a18-be6b-5bc306eb3d85"
-            ],
-            "target_groups": [
-                "ENTERPRISES",
-                "INDIVIDUALS"
-            ],
-            "life_events": [
-                "BUILDING_HOME"
-            ],
-            "links": [
-            ],
-            "channels": [
-                {
-                    "id": 3468,
-                    "type": "ESERVICE",
-                    "type_string": "Elektronisk tjänst",
-                    "name": "Ansök om bygglov eller utlåtande",
-                    "provided_languages": [
-                        "fi",
-                        "sv"
-                    ],
-                    "requires_authentication": true,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": true,
-                    "for_corporate_customer": true,
-                    "links": [
-                        {
-                            "type": "INTERNET",
-                            "title": "Gå till Lupapiste",
-                            "url": "https:\/\/www.lupapiste.fi\/login\/sv"
-                        }
-                    ],
-                    "availabilities": [
-                    ]
-                }
-            ]
-        }
-    },
-    {
         "id": 5304,
         "fi": {
             "id": 5304,
@@ -10473,6 +10311,226 @@
                             "title": "Gå till Lupapiste",
                             "url": "https:\/\/www.lupapiste.fi\/login\/sv"
                         }
+                    ],
+                    "availabilities": [
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "id": 5091,
+        "fi": {
+            "id": 5091,
+            "exact_descriptions": [
+                10430
+            ],
+            "service_id": 10634,
+            "type": "PERMISSION",
+            "name": "Hae rakentamislupaa",
+            "description": "Hae rakentamislupaa Helsingin kaupungin rakennusvalvonnalta sähköisesti Lupapisteessä.",
+            "information": "Hae rakentamislupaa Helsingin kaupungin rakennusvalvonnalta sähköisesti Lupapisteessä. Ennen hakemuksen jättämistä tutustu rakennusvalvonnan ennakkoneuvotteluohjeeseen ja varaa ennakkoneuvottelu Bookings-palvelun kautta alueen lupakäsittelijälle. Ennakkoneuvottelussa annetaan tarpeellista ohjeistusta luvan hakemisesta ja siihen edellytettävistä asiakirjoista.",
+            "provided_languages": [
+                "fi",
+                "sv"
+            ],
+            "responsible_depts": [
+                "85080572-9a95-4a18-be6b-5bc306eb3d85"
+            ],
+            "target_groups": [
+                "ENTERPRISES",
+                "INDIVIDUALS"
+            ],
+            "life_events": [
+                "BUILDING_HOME"
+            ],
+            "links": [
+            ],
+            "channels": [
+                {
+                    "id": 4591,
+                    "type": "WEBPAGE",
+                    "type_string": "Verkkosivu",
+                    "name": "Lisätietoa rakentamisluvasta ja muista lupatyypeistä",
+                    "provided_languages": [
+                        "en",
+                        "fi",
+                        "sv"
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": true,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "INTERNET",
+                            "title": "Rakentamislupa ja muut lupatyypit",
+                            "url": "https:\/\/www.hel.fi\/fi\/kaupunkiymparisto-ja-liikenne\/tontit-ja-rakentamisen-luvat\/rakentamisluvan-hakeminen\/rakentamislupa-ja-muut-lupatyypit"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                },
+                {
+                    "id": 4592,
+                    "type": "WEBPAGE",
+                    "type_string": "Verkkosivu",
+                    "name": "Tutustu ennakkoneuvotteluohjeeseen",
+                    "provided_languages": [
+                        "fi"
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": true,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "INTERNET",
+                            "title": "Ennakkoneuvotteluohje (pdf)",
+                            "url": "https:\/\/www.hel.fi\/static\/rakvv\/ohjeet\/Ennakkoneuvottelu.pdf"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "id": 5091,
+            "exact_descriptions": [
+                10430
+            ],
+            "service_id": 10634,
+            "type": "PERMISSION",
+            "name": "Apply for a building permit or statement",
+            "processing_time": "The processing time for a building permit is 99 days.",
+            "provided_languages": [
+                "fi",
+                "sv"
+            ],
+            "responsible_depts": [
+                "85080572-9a95-4a18-be6b-5bc306eb3d85"
+            ],
+            "target_groups": [
+                "ENTERPRISES",
+                "INDIVIDUALS"
+            ],
+            "life_events": [
+                "BUILDING_HOME"
+            ],
+            "links": [
+            ],
+            "channels": [
+                {
+                    "id": 4591,
+                    "type": "WEBPAGE",
+                    "type_string": "Webpage",
+                    "provided_languages": [
+                        "en",
+                        "fi",
+                        "sv"
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": true,
+                    "for_corporate_customer": true,
+                    "links": [
+                    ],
+                    "availabilities": [
+                    ]
+                },
+                {
+                    "id": 4592,
+                    "type": "WEBPAGE",
+                    "type_string": "Webpage",
+                    "provided_languages": [
+                        "fi"
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": true,
+                    "for_corporate_customer": true,
+                    "links": [
+                    ],
+                    "availabilities": [
+                    ]
+                }
+            ]
+        },
+        "sv": {
+            "id": 5091,
+            "exact_descriptions": [
+                10430
+            ],
+            "service_id": 10634,
+            "type": "PERMISSION",
+            "name": "Ansök om bygglov eller utlåtande",
+            "processing_time": "Handläggningstiden för ett bygglov är 99 dagar.",
+            "provided_languages": [
+                "fi",
+                "sv"
+            ],
+            "responsible_depts": [
+                "85080572-9a95-4a18-be6b-5bc306eb3d85"
+            ],
+            "target_groups": [
+                "ENTERPRISES",
+                "INDIVIDUALS"
+            ],
+            "life_events": [
+                "BUILDING_HOME"
+            ],
+            "links": [
+            ],
+            "channels": [
+                {
+                    "id": 4591,
+                    "type": "WEBPAGE",
+                    "type_string": "Webbsida",
+                    "provided_languages": [
+                        "en",
+                        "fi",
+                        "sv"
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": true,
+                    "for_corporate_customer": true,
+                    "links": [
+                    ],
+                    "availabilities": [
+                    ]
+                },
+                {
+                    "id": 4592,
+                    "type": "WEBPAGE",
+                    "type_string": "Webbsida",
+                    "provided_languages": [
+                        "fi"
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": true,
+                    "for_corporate_customer": true,
+                    "links": [
                     ],
                     "availabilities": [
                     ]
@@ -81015,6 +81073,89 @@
                 }
             ]
         }
+    },
+    {
+        "id": 5932,
+        "fi": {
+            "id": 5932,
+            "exact_descriptions": [
+            ],
+            "service_id": 10634,
+            "type": "APPOINTMENT",
+            "name": "Varaa aika ennakkoneuvotteluun",
+            "description": "Ennen rakentamislupahakemuksen jättämistä tutustu rakennusvalvonnan ennakkoneuvotteluohjeeseen ja varaa ennakkoneuvottelu Bookings-palvelun kautta alueen lupakäsittelijälle. Ennakkoneuvottelussa annetaan tarpeellista ohjeistusta luvan hakemisesta ja siihen edellytettävistä asiakirjoista.",
+            "provided_languages": [
+                "fi",
+                "sv"
+            ],
+            "responsible_depts": [
+                "85080572-9a95-4a18-be6b-5bc306eb3d85"
+            ],
+            "target_groups": [
+                "ENTERPRISES"
+            ],
+            "life_events": [
+            ],
+            "links": [
+            ],
+            "channels": [
+                {
+                    "id": 4593,
+                    "type": "WEBPAGE",
+                    "type_string": "Verkkosivu",
+                    "name": "Tutustu ennakkoneuvotteluohjeeseen",
+                    "provided_languages": [
+                        "fi"
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": false,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "INTERNET",
+                            "title": "Ennakkoneuvotteluohje (pdf)",
+                            "url": "https:\/\/www.hel.fi\/static\/rakvv\/ohjeet\/Ennakkoneuvottelu.pdf"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                },
+                {
+                    "id": 4594,
+                    "type": "WEBPAGE",
+                    "type_string": "Verkkosivu",
+                    "name": "Varaa ennakkoneuvottelu alueen lupakäsittelijälle",
+                    "provided_languages": [
+                        "fi",
+                        "sv"
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": false,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "INTERNET",
+                            "title": "Katso alueen lupakäsittelijän yhteystiedot ja varaa aika",
+                            "url": "https:\/\/www.hel.fi\/fi\/kaupunkiymparisto-ja-liikenne\/tontit-ja-rakentamisen-luvat\/yhteystiedot-tontti-ja-lupa-asioissa"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                }
+            ]
+        },
+        "en": [
+        ],
+        "sv": [
+        ]
     },
     {
         "id": 5220,
