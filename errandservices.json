@@ -70415,8 +70415,7 @@
             "service_id": 10098,
             "type": "NOTICE",
             "name": "Tee ilmoitus terveydensuojelulain mukaisesta toiminnasta",
-            "description": "Tee ilmoitus terveydensuojelulain mukaisesta toiminnasta Ilppa.fi-ilmoituspalvelussa tai lomakkeella.",
-            "processing_time": "Käsittelyaika on 7 vuorokautta.",
+            "description": "Tee ilmoitus terveydensuojelulain mukaisesta toiminnasta ympäristöterveydenhuollon Ilppa-ilmoituspalvelussa tai lomakkeella.\n\nKerro ilmoituksessa toiminnastasi ja käytettävistä tiloista. Tärkeää on, että listaat kaikki tarjottavat palvelut kohdassa \"toiminnan kuvaus\". Kerro muutosilmoitusta tehdessäsi mahdollisimman tarkasti, mikä toiminnassa tai tiloissa muuttuu. Suosittelemme tekemään ilmoituksen sähköisesti. Kun teet ilmoituksen Ilppa-palvelussa, pääset myöhemmin tarkastelemaan ilmoittamiasi tietoja palvelussa. \n\nKäsittelemme ilmoituksen viikon kuluessa.",
             "provided_languages": [
                 "en",
                 "fi",
@@ -70437,8 +70436,8 @@
                     "id": 2429,
                     "type": "PRINTABLE_FORM",
                     "type_string": "Tulostettavat lomakkeet",
-                    "name": "Tee ilmoitus lomakkeella",
-                    "information": "Tee ilmoitus PDF- tai Word-lomakkeella. Lähetä lomake liitteineen sähköpostitse osoitteeseen kymp.terveydensuojelu@hel.fi tai tulosta lomake ja lähetä se postitse:\n \nYmpäristöpalvelut\/ympäristöterveysyksikkö\nPL 58235, 00099\nHelsingin kaupunki",
+                    "name": "Ilmoita toiminnasta sähköpostitse tai postitse",
+                    "information": "Jos et voi tehdä ilmoitusta Ilppa-palvelussa, täytä pdf- tai Word-lomake. Lähetä se liitteineen sähköpostitse osoitteeseen kymp.terveydensuojelu@hel.fi tai tulosta lomake ja lähetä se postitse: \n\nYmpäristöpalvelut\/ympäristöterveysyksikkö \nPL 58235, 00099 \nHelsingin kaupunki",
                     "provided_languages": [
                     ],
                     "requires_authentication": false,
@@ -70450,14 +70449,14 @@
                     "for_corporate_customer": true,
                     "links": [
                         {
-                            "type": "INTERNET",
-                            "title": "Ilmoituslomake (PDF)",
+                            "type": "FORM",
+                            "title": "Ilmoitus: terveydensuojelulain mukainen toiminta (pdf)",
                             "url": "https:\/\/www.hel.fi\/static\/liitteet-2019\/Kymp\/asuminen-ja-ymparisto\/ymparistoterveys\/YmpaTsl13.pdf",
                             "file_format": "PDF"
                         },
                         {
-                            "type": "INTERNET",
-                            "title": "Ilmoituslomake (Word)",
+                            "type": "FORM",
+                            "title": "Ilmoitus: terveydensuojelulain mukainen toiminta (Word)",
                             "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/tsl_lomakkeet\/ymktsl13.docx",
                             "file_format": "WORD"
                         }
@@ -70469,7 +70468,7 @@
                     "id": 3841,
                     "type": "ESERVICE",
                     "type_string": "Verkkoasiointi",
-                    "name": "Tee ilmoitus sähköisessä palvelussa",
+                    "name": "Ilmoita toiminnasta verkossa",
                     "prerequisites": "Vaatii tunnistautumisen.",
                     "provided_languages": [
                         "fi",
@@ -70485,7 +70484,7 @@
                     "links": [
                         {
                             "type": "INTERNET",
-                            "title": "Siirry Ilppa.fi-palveluun",
+                            "title": "Siirry Ilppa-palveluun",
                             "url": "https:\/\/ilppa.fi\/etusivu",
                             "file_format": "HTML"
                         }
