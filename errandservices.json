@@ -72962,9 +72962,7 @@
             "type": "APPLICATION",
             "name": "Tee vedenjakelua koskeva hakemus tai ilmoitus",
             "name_synonyms": "juomavesi, talousvesi",
-            "description": "Vedenjakelua tai vesiosuuskuntaa koskevat ilmoitukset ja hakemukset toimitat Helsingin talousvesivalvontaan Ilppa-asiointipalvelun kautta tai erillisellä lomakkeella. Ilmoituksen tai hakemuksen käsittelystä peritään hinnaston mukainen maksu.",
-            "processing_time": "Käsittelyaika on 30 vuorokautta.",
-            "information": "Jos et voi täyttää hakemusta Ilppa-palvelussa, täytä PDF tai Word-lomake ja lähetä se talousvesivalvontaan sähköpostitse osoitteeseen kymp.talousvesivalvonta@hel.fi. Voit myös tulostaa lomakkeen ja lähettää sen postitse osoitteeseen Helsingin kaupungin kirjaamo \/ ympäristöpalvelut \/ elintarviketurvallisuusyksikkö, PL 10, 00099 Helsingin kaupunki.",
+            "description": "Tee talousvettä koskeva hakemus tai ilmoitus lomakkeella.\n\nTee hakemus talousvettä toimittavalle laitokselle vähintään kolme kuukautta ennen toiminnan aloittamista. Tee olennaista muutosta koskeva hakemus viimeistään 30 vuorokautta ennen toiminnan muuttamista. \n\nKäsittelyaikamme on 30 vuorokautta.",
             "provided_languages": [
                 "en",
                 "fi",
@@ -72974,24 +72972,20 @@
                 "85080572-9a95-4a18-be6b-5bc306eb3d85"
             ],
             "target_groups": [
+                "ASSOCIATIONS",
                 "ENTERPRISES"
             ],
             "life_events": [
             ],
             "links": [
-                {
-                    "type": "INTERNET",
-                    "title": "Ympäristöterveydenhuollon hinnasto (pdf)",
-                    "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/ymparistoterveydenhuollon-taksa.pdf",
-                    "file_format": "PDF"
-                }
             ],
             "channels": [
                 {
                     "id": 2866,
                     "type": "PRINTABLE_FORM",
                     "type_string": "Tulostettavat lomakkeet",
-                    "name": "Tee vedenjakelua koskeva hakemus tai ilmoitus",
+                    "name": "Tee vedenjakelun ilmoitus tai hakemus",
+                    "information": "Tee hakemus tai ilmoitus pdf- tai Word-lomakkeella. Lähetä se sähköpostitse osoitteeseen kymp.talousvesivalvonta@hel.fi tai tulosta lomake ja lähetä se postitse: \n\nHelsingin kaupungin kirjaamo \/ ympäristöpalvelut \/ elintarviketurvallisuusyksikkö \nPL 10, 00099 Helsingin kaupunki",
                     "provided_languages": [
                     ],
                     "requires_authentication": false,
@@ -73015,37 +73009,10 @@
                             "file_format": "PDF"
                         },
                         {
-                            "type": "INTERNET",
+                            "type": "FORM",
                             "title": "Ilmoitus yleisötapahtuman vesijärjestelyistä (Word)",
                             "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/el_lomakkeet\/Tapahtuman_vesijarjestelyt.docx",
                             "file_format": "WORD"
-                        }
-                    ],
-                    "availabilities": [
-                    ]
-                },
-                {
-                    "id": 3849,
-                    "type": "ESERVICE",
-                    "type_string": "Verkkoasiointi",
-                    "name": "Tee ilmoitus sähköisessä palvelussa",
-                    "provided_languages": [
-                        "fi",
-                        "sv"
-                    ],
-                    "requires_authentication": true,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": true,
-                    "links": [
-                        {
-                            "type": "INTERNET",
-                            "title": "Siirry Ilppa.fi-palveluun",
-                            "url": "https:\/\/ilppa.fi\/etusivu",
-                            "file_format": "HTML"
                         }
                     ],
                     "availabilities": [
@@ -73073,6 +73040,7 @@
                 "85080572-9a95-4a18-be6b-5bc306eb3d85"
             ],
             "target_groups": [
+                "ASSOCIATIONS",
                 "ENTERPRISES"
             ],
             "life_events": [
@@ -73104,33 +73072,6 @@
                     ],
                     "availabilities": [
                     ]
-                },
-                {
-                    "id": 3849,
-                    "type": "ESERVICE",
-                    "type_string": "E-services",
-                    "name": "Online services",
-                    "provided_languages": [
-                        "fi",
-                        "sv"
-                    ],
-                    "requires_authentication": true,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": true,
-                    "links": [
-                        {
-                            "type": "INTERNET",
-                            "title": "Go to the Ilppa.fi service",
-                            "url": "https:\/\/ilppa.fi\/etusivu",
-                            "file_format": "HTML"
-                        }
-                    ],
-                    "availabilities": [
-                    ]
                 }
             ]
         },
@@ -73154,6 +73095,7 @@
                 "85080572-9a95-4a18-be6b-5bc306eb3d85"
             ],
             "target_groups": [
+                "ASSOCIATIONS",
                 "ENTERPRISES"
             ],
             "life_events": [
@@ -73199,33 +73141,6 @@
                             "title": "Anmälan om vattendistribution vid evenemang (word, på finska)",
                             "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/el_lomakkeet\/Tapahtuman_vesijarjestelyt.docx",
                             "file_format": "WORD"
-                        }
-                    ],
-                    "availabilities": [
-                    ]
-                },
-                {
-                    "id": 3849,
-                    "type": "ESERVICE",
-                    "type_string": "Elektronisk tjänst",
-                    "name": "Elektronisk ärendehantering",
-                    "provided_languages": [
-                        "fi",
-                        "sv"
-                    ],
-                    "requires_authentication": true,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": true,
-                    "links": [
-                        {
-                            "type": "INTERNET",
-                            "title": "Till Ilppa.fi-tjänsten",
-                            "url": "https:\/\/ilppa.fi\/etusivu",
-                            "file_format": "HTML"
                         }
                     ],
                     "availabilities": [
