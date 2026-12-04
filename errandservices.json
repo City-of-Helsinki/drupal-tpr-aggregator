@@ -10328,8 +10328,7 @@
             "service_id": 10634,
             "type": "PERMISSION",
             "name": "Hae rakentamislupaa",
-            "description": "Hae rakentamislupaa Helsingin kaupungin rakennusvalvonnalta sähköisesti Lupapisteessä.",
-            "information": "Hae rakentamislupaa Helsingin kaupungin rakennusvalvonnalta sähköisesti Lupapisteessä. Ennen hakemuksen jättämistä tutustu rakennusvalvonnan ennakkoneuvotteluohjeeseen ja varaa ennakkoneuvottelu Bookings-palvelun kautta alueen lupakäsittelijälle. Ennakkoneuvottelussa annetaan tarpeellista ohjeistusta luvan hakemisesta ja siihen edellytettävistä asiakirjoista.",
+            "description": "Tutustu Helsingin rakennusvalvonnan ohjeisiin ja hae rakentamislupaa.",
             "provided_languages": [
                 "fi",
                 "sv"
@@ -10351,7 +10350,7 @@
                     "id": 4591,
                     "type": "WEBPAGE",
                     "type_string": "Verkkosivu",
-                    "name": "Lisätietoa rakentamisluvasta ja muista lupatyypeistä",
+                    "name": "Tutustu ohjeisiin verkkosivuillamme",
                     "provided_languages": [
                         "en",
                         "fi",
@@ -10369,31 +10368,6 @@
                             "type": "INTERNET",
                             "title": "Rakentamislupa ja muut lupatyypit",
                             "url": "https:\/\/www.hel.fi\/fi\/kaupunkiymparisto-ja-liikenne\/tontit-ja-rakentamisen-luvat\/rakentamisluvan-hakeminen\/rakentamislupa-ja-muut-lupatyypit"
-                        }
-                    ],
-                    "availabilities": [
-                    ]
-                },
-                {
-                    "id": 4592,
-                    "type": "WEBPAGE",
-                    "type_string": "Verkkosivu",
-                    "name": "Tutustu ennakkoneuvotteluohjeeseen",
-                    "provided_languages": [
-                        "fi"
-                    ],
-                    "requires_authentication": false,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": true,
-                    "for_corporate_customer": true,
-                    "links": [
-                        {
-                            "type": "INTERNET",
-                            "title": "Ennakkoneuvotteluohje (pdf)",
-                            "url": "https:\/\/www.hel.fi\/static\/rakvv\/ohjeet\/Ennakkoneuvottelu.pdf"
                         }
                     ],
                     "availabilities": [
@@ -10447,25 +10421,6 @@
                     ],
                     "availabilities": [
                     ]
-                },
-                {
-                    "id": 4592,
-                    "type": "WEBPAGE",
-                    "type_string": "Webpage",
-                    "provided_languages": [
-                        "fi"
-                    ],
-                    "requires_authentication": false,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": true,
-                    "for_corporate_customer": true,
-                    "links": [
-                    ],
-                    "availabilities": [
-                    ]
                 }
             ]
         },
@@ -10503,25 +10458,6 @@
                         "en",
                         "fi",
                         "sv"
-                    ],
-                    "requires_authentication": false,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": true,
-                    "for_corporate_customer": true,
-                    "links": [
-                    ],
-                    "availabilities": [
-                    ]
-                },
-                {
-                    "id": 4592,
-                    "type": "WEBPAGE",
-                    "type_string": "Webbsida",
-                    "provided_languages": [
-                        "fi"
                     ],
                     "requires_authentication": false,
                     "saved_to_customer_folder": false,
@@ -81070,11 +81006,12 @@
         "fi": {
             "id": 5932,
             "exact_descriptions": [
+                10432
             ],
             "service_id": 10634,
             "type": "APPOINTMENT",
             "name": "Varaa aika ennakkoneuvotteluun",
-            "description": "Ennen rakentamislupahakemuksen jättämistä tutustu rakennusvalvonnan ennakkoneuvotteluohjeeseen ja varaa ennakkoneuvottelu Bookings-palvelun kautta alueen lupakäsittelijälle. Ennakkoneuvottelussa annetaan tarpeellista ohjeistusta luvan hakemisesta ja siihen edellytettävistä asiakirjoista.",
+            "description": "Ennen rakentamislupahakemuksen jättämistä tutustu rakennusvalvonnan ennakkoneuvotteluohjeeseen ja varaa ennakkoneuvottelu alueen lupakäsittelijälle. Ennakkoneuvottelussa annetaan tarpeellista ohjeistusta luvan hakemisesta ja siihen edellytettävistä asiakirjoista.",
             "provided_languages": [
                 "fi",
                 "sv"
@@ -81083,43 +81020,20 @@
                 "85080572-9a95-4a18-be6b-5bc306eb3d85"
             ],
             "target_groups": [
-                "ENTERPRISES"
+                "ENTERPRISES",
+                "INDIVIDUALS"
             ],
             "life_events": [
+                "BUILDING_HOME"
             ],
             "links": [
             ],
             "channels": [
                 {
-                    "id": 4593,
-                    "type": "WEBPAGE",
-                    "type_string": "Verkkosivu",
-                    "name": "Tutustu ennakkoneuvotteluohjeeseen",
-                    "provided_languages": [
-                        "fi"
-                    ],
-                    "requires_authentication": false,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": true,
-                    "links": [
-                        {
-                            "type": "INTERNET",
-                            "title": "Ennakkoneuvotteluohje (pdf)",
-                            "url": "https:\/\/www.hel.fi\/static\/rakvv\/ohjeet\/Ennakkoneuvottelu.pdf"
-                        }
-                    ],
-                    "availabilities": [
-                    ]
-                },
-                {
                     "id": 4594,
                     "type": "WEBPAGE",
                     "type_string": "Verkkosivu",
-                    "name": "Varaa ennakkoneuvottelu alueen lupakäsittelijälle",
+                    "name": "Tutustu ohjeisiin ja katso yhteystiedot",
                     "provided_languages": [
                         "fi",
                         "sv"
@@ -81129,7 +81043,7 @@
                     "e_processing": false,
                     "e_decision": false,
                     "payment_enabled": false,
-                    "for_personal_customer": false,
+                    "for_personal_customer": true,
                     "for_corporate_customer": true,
                     "links": [
                         {
