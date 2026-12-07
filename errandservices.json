@@ -70405,273 +70405,6 @@
         }
     },
     {
-        "id": 4042,
-        "fi": {
-            "id": 4042,
-            "exact_descriptions": [
-                4932,
-                6161
-            ],
-            "service_id": 10098,
-            "type": "NOTICE",
-            "name": "Tee ilmoitus terveydensuojelulain mukaisesta toiminnasta",
-            "description": "Tee ilmoitus terveydensuojelulain mukaisesta toiminnasta ympäristöterveydenhuollon Ilppa-ilmoituspalvelussa tai lomakkeella.\n\nKerro ilmoituksessa toiminnastasi ja käytettävistä tiloista. Tärkeää on, että listaat kaikki tarjottavat palvelut kohdassa \"toiminnan kuvaus\". Kerro muutosilmoitusta tehdessäsi mahdollisimman tarkasti, mikä toiminnassa tai tiloissa muuttuu. Suosittelemme tekemään ilmoituksen sähköisesti. Kun teet ilmoituksen Ilppa-palvelussa, pääset myöhemmin tarkastelemaan ilmoittamiasi tietoja palvelussa. \n\nKäsittelemme ilmoituksen viikon kuluessa.",
-            "provided_languages": [
-                "en",
-                "fi",
-                "sv"
-            ],
-            "responsible_depts": [
-                "85080572-9a95-4a18-be6b-5bc306eb3d85"
-            ],
-            "target_groups": [
-                "ENTERPRISES"
-            ],
-            "life_events": [
-            ],
-            "links": [
-            ],
-            "channels": [
-                {
-                    "id": 2429,
-                    "type": "PRINTABLE_FORM",
-                    "type_string": "Tulostettavat lomakkeet",
-                    "name": "Ilmoita toiminnasta sähköpostitse tai postitse",
-                    "information": "Jos et voi tehdä ilmoitusta Ilppa-palvelussa, täytä pdf- tai Word-lomake. Lähetä se liitteineen sähköpostitse osoitteeseen kymp.terveydensuojelu@hel.fi tai tulosta lomake ja lähetä se postitse: \n\nYmpäristöpalvelut\/ympäristöterveysyksikkö \nPL 58235, 00099 \nHelsingin kaupunki",
-                    "provided_languages": [
-                    ],
-                    "requires_authentication": false,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": true,
-                    "links": [
-                        {
-                            "type": "FORM",
-                            "title": "Ilmoitus: terveydensuojelulain mukainen toiminta (pdf)",
-                            "url": "https:\/\/www.hel.fi\/static\/liitteet-2019\/Kymp\/asuminen-ja-ymparisto\/ymparistoterveys\/YmpaTsl13.pdf",
-                            "file_format": "PDF"
-                        },
-                        {
-                            "type": "FORM",
-                            "title": "Ilmoitus: terveydensuojelulain mukainen toiminta (Word)",
-                            "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/tsl_lomakkeet\/ymktsl13.docx",
-                            "file_format": "WORD"
-                        }
-                    ],
-                    "availabilities": [
-                    ]
-                },
-                {
-                    "id": 3841,
-                    "type": "ESERVICE",
-                    "type_string": "Verkkoasiointi",
-                    "name": "Ilmoita toiminnasta verkossa",
-                    "prerequisites": "Vaatii tunnistautumisen.",
-                    "provided_languages": [
-                        "fi",
-                        "sv"
-                    ],
-                    "requires_authentication": true,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": true,
-                    "links": [
-                        {
-                            "type": "INTERNET",
-                            "title": "Siirry Ilppa-palveluun",
-                            "url": "https:\/\/ilppa.fi\/etusivu",
-                            "file_format": "HTML"
-                        }
-                    ],
-                    "availabilities": [
-                    ]
-                }
-            ]
-        },
-        "en": {
-            "id": 4042,
-            "exact_descriptions": [
-                4932,
-                6161
-            ],
-            "service_id": 10098,
-            "type": "NOTICE",
-            "name": "Submit a notification of operations under the Health Protection Act",
-            "description": "Submit a notification of an activity under the Health Protection Act using the Ilppa.fi notification service or the form.",
-            "processing_time": "Processing time is 7 days.",
-            "provided_languages": [
-                "en",
-                "fi",
-                "sv"
-            ],
-            "responsible_depts": [
-                "85080572-9a95-4a18-be6b-5bc306eb3d85"
-            ],
-            "target_groups": [
-                "ENTERPRISES"
-            ],
-            "life_events": [
-            ],
-            "links": [
-            ],
-            "channels": [
-                {
-                    "id": 2429,
-                    "type": "PRINTABLE_FORM",
-                    "type_string": "Printable form",
-                    "name": "Submit a notification using the form",
-                    "information": "Submit a notification using a PDF or Word form. Please send the form and its attachments by email to kymp.terveydensuojelu@hel.fi or print out the form and send it by post:\n\nYmpäristöpalvelut\/ympäristöterveysyksikkö\nPL 58235, 00099\nHelsingin kaupunki",
-                    "provided_languages": [
-                    ],
-                    "requires_authentication": false,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": true,
-                    "links": [
-                        {
-                            "type": "INTERNET",
-                            "title": "Notification in accordance with the Health Protection Act (PDF)",
-                            "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/tsl_lomakkeet\/ympatsl13-en.pdf"
-                        },
-                        {
-                            "type": "INTERNET",
-                            "title": "Notification in accordance with the Health Protection Act (Word)",
-                            "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/tsl_lomakkeet\/ympatsl13-en.doc"
-                        }
-                    ],
-                    "availabilities": [
-                    ]
-                },
-                {
-                    "id": 3841,
-                    "type": "ESERVICE",
-                    "type_string": "E-services",
-                    "name": "Submit a notification via the e-service",
-                    "prerequisites": "Requires authentication.",
-                    "provided_languages": [
-                        "fi",
-                        "sv"
-                    ],
-                    "requires_authentication": true,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": true,
-                    "links": [
-                        {
-                            "type": "INTERNET",
-                            "title": "Go to the Ilppa.fi service",
-                            "url": "https:\/\/ilppa.fi\/etusivu",
-                            "file_format": "HTML"
-                        }
-                    ],
-                    "availabilities": [
-                    ]
-                }
-            ]
-        },
-        "sv": {
-            "id": 4042,
-            "exact_descriptions": [
-                4932,
-                6161
-            ],
-            "service_id": 10098,
-            "type": "NOTICE",
-            "name": "Anmäl verksamhet i enlighet med hälsoskyddslagen",
-            "description": "Anmäl verksamhet i enlighet med hälsoskyddslagen i anmälningstjänsten Ilppa.fi eller med en blankett.",
-            "processing_time": "Tid för handläggningen är 7 dygn.",
-            "provided_languages": [
-                "en",
-                "fi",
-                "sv"
-            ],
-            "responsible_depts": [
-                "85080572-9a95-4a18-be6b-5bc306eb3d85"
-            ],
-            "target_groups": [
-                "ENTERPRISES"
-            ],
-            "life_events": [
-            ],
-            "links": [
-            ],
-            "channels": [
-                {
-                    "id": 2429,
-                    "type": "PRINTABLE_FORM",
-                    "type_string": "Utskrivbar blankett",
-                    "name": "Gör anmälan med pappersblankett",
-                    "information": "Gör anmälan med PDF- eller Word-blankett. Lämna in blanketten och bilagorna per e-post till adressen kymp.terveydensuojelu@hel.fi eller skriv ut blanketten och skicka den per post till:\n\nYmpäristöpalvelut\/ympäristöterveysyksikkö\nPL 58235, 00099\nHelsingin kaupunki",
-                    "provided_languages": [
-                    ],
-                    "requires_authentication": false,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": true,
-                    "links": [
-                        {
-                            "type": "INTERNET",
-                            "title": "Anmälningsblankett (pdf)",
-                            "url": "https:\/\/www.hel.fi\/static\/liitteet-2019\/Kymp\/asuminen-ja-ymparisto\/ymparistoterveys\/YmpaTsl13_sv.pdf",
-                            "file_format": "PDF"
-                        },
-                        {
-                            "type": "INTERNET",
-                            "title": "Anmälningsblankett (Word)",
-                            "url": "https:\/\/www.hel.fi\/static\/liitteet-2019\/Kymp\/asuminen-ja-ymparisto\/ymparistoterveys\/YmpaTsl13_sv.docx",
-                            "file_format": "WORD"
-                        }
-                    ],
-                    "availabilities": [
-                    ]
-                },
-                {
-                    "id": 3841,
-                    "type": "ESERVICE",
-                    "type_string": "Elektronisk tjänst",
-                    "name": "Gör en anmälan i e-tjänsten",
-                    "prerequisites": "Kräver identifiering.\n",
-                    "provided_languages": [
-                        "fi",
-                        "sv"
-                    ],
-                    "requires_authentication": true,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": true,
-                    "links": [
-                        {
-                            "type": "INTERNET",
-                            "title": "Till Ilppa.fi-tjänsten",
-                            "url": "https:\/\/ilppa.fi\/etusivu",
-                            "file_format": "HTML"
-                        }
-                    ],
-                    "availabilities": [
-                    ]
-                }
-            ]
-        }
-    },
-    {
         "id": 5325,
         "fi": {
             "id": 5325,
@@ -72772,6 +72505,273 @@
         }
     },
     {
+        "id": 4042,
+        "fi": {
+            "id": 4042,
+            "exact_descriptions": [
+                4932,
+                6161
+            ],
+            "service_id": 10098,
+            "type": "NOTICE",
+            "name": "Tee terveydensuojelun ilmoitus",
+            "description": "Tee ilmoitus terveydensuojelulain mukaisesta toiminnasta ympäristöterveydenhuollon Ilppa-ilmoituspalvelussa tai lomakkeella.\n\nKerro ilmoituksessa toiminnastasi ja käytettävistä tiloista. Tärkeää on, että listaat kaikki tarjottavat palvelut kohdassa \"toiminnan kuvaus\". Kerro muutosilmoitusta tehdessäsi mahdollisimman tarkasti, mikä toiminnassa tai tiloissa muuttuu. Suosittelemme tekemään ilmoituksen sähköisesti. Kun teet ilmoituksen Ilppa-palvelussa, pääset myöhemmin tarkastelemaan ilmoittamiasi tietoja palvelussa. \n\nKäsittelemme ilmoituksen viikon kuluessa.",
+            "provided_languages": [
+                "en",
+                "fi",
+                "sv"
+            ],
+            "responsible_depts": [
+                "85080572-9a95-4a18-be6b-5bc306eb3d85"
+            ],
+            "target_groups": [
+                "ENTERPRISES"
+            ],
+            "life_events": [
+            ],
+            "links": [
+            ],
+            "channels": [
+                {
+                    "id": 2429,
+                    "type": "PRINTABLE_FORM",
+                    "type_string": "Tulostettavat lomakkeet",
+                    "name": "Ilmoita toiminnasta sähköpostitse tai postitse",
+                    "information": "Jos et voi tehdä ilmoitusta Ilppa-palvelussa, täytä pdf- tai Word-lomake. Lähetä se liitteineen sähköpostitse osoitteeseen kymp.terveydensuojelu@hel.fi tai tulosta lomake ja lähetä se postitse: \n\nYmpäristöpalvelut\/ympäristöterveysyksikkö \nPL 58235, 00099 \nHelsingin kaupunki",
+                    "provided_languages": [
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": false,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "FORM",
+                            "title": "Ilmoitus: terveydensuojelulain mukainen toiminta (pdf)",
+                            "url": "https:\/\/www.hel.fi\/static\/liitteet-2019\/Kymp\/asuminen-ja-ymparisto\/ymparistoterveys\/YmpaTsl13.pdf",
+                            "file_format": "PDF"
+                        },
+                        {
+                            "type": "FORM",
+                            "title": "Ilmoitus: terveydensuojelulain mukainen toiminta (Word)",
+                            "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/tsl_lomakkeet\/ymktsl13.docx",
+                            "file_format": "WORD"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                },
+                {
+                    "id": 3841,
+                    "type": "ESERVICE",
+                    "type_string": "Verkkoasiointi",
+                    "name": "Ilmoita toiminnasta verkossa",
+                    "prerequisites": "Vaatii tunnistautumisen.",
+                    "provided_languages": [
+                        "fi",
+                        "sv"
+                    ],
+                    "requires_authentication": true,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": false,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "INTERNET",
+                            "title": "Siirry Ilppa-palveluun",
+                            "url": "https:\/\/ilppa.fi\/",
+                            "file_format": "HTML"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "id": 4042,
+            "exact_descriptions": [
+                4932,
+                6161
+            ],
+            "service_id": 10098,
+            "type": "NOTICE",
+            "name": "Submit a notification of operations under the Health Protection Act",
+            "description": "Submit a notification of an activity under the Health Protection Act using the Ilppa.fi notification service or the form.",
+            "processing_time": "Processing time is 7 days.",
+            "provided_languages": [
+                "en",
+                "fi",
+                "sv"
+            ],
+            "responsible_depts": [
+                "85080572-9a95-4a18-be6b-5bc306eb3d85"
+            ],
+            "target_groups": [
+                "ENTERPRISES"
+            ],
+            "life_events": [
+            ],
+            "links": [
+            ],
+            "channels": [
+                {
+                    "id": 2429,
+                    "type": "PRINTABLE_FORM",
+                    "type_string": "Printable form",
+                    "name": "Submit a notification using the form",
+                    "information": "Submit a notification using a PDF or Word form. Please send the form and its attachments by email to kymp.terveydensuojelu@hel.fi or print out the form and send it by post:\n\nYmpäristöpalvelut\/ympäristöterveysyksikkö\nPL 58235, 00099\nHelsingin kaupunki",
+                    "provided_languages": [
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": false,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "INTERNET",
+                            "title": "Notification in accordance with the Health Protection Act (PDF)",
+                            "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/tsl_lomakkeet\/ympatsl13-en.pdf"
+                        },
+                        {
+                            "type": "INTERNET",
+                            "title": "Notification in accordance with the Health Protection Act (Word)",
+                            "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/tsl_lomakkeet\/ympatsl13-en.doc"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                },
+                {
+                    "id": 3841,
+                    "type": "ESERVICE",
+                    "type_string": "E-services",
+                    "name": "Submit a notification via the e-service",
+                    "prerequisites": "Requires authentication.",
+                    "provided_languages": [
+                        "fi",
+                        "sv"
+                    ],
+                    "requires_authentication": true,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": false,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "INTERNET",
+                            "title": "Go to the Ilppa.fi service",
+                            "url": "https:\/\/ilppa.fi\/etusivu",
+                            "file_format": "HTML"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                }
+            ]
+        },
+        "sv": {
+            "id": 4042,
+            "exact_descriptions": [
+                4932,
+                6161
+            ],
+            "service_id": 10098,
+            "type": "NOTICE",
+            "name": "Anmäl verksamhet i enlighet med hälsoskyddslagen",
+            "description": "Anmäl verksamhet i enlighet med hälsoskyddslagen i anmälningstjänsten Ilppa.fi eller med en blankett.",
+            "processing_time": "Tid för handläggningen är 7 dygn.",
+            "provided_languages": [
+                "en",
+                "fi",
+                "sv"
+            ],
+            "responsible_depts": [
+                "85080572-9a95-4a18-be6b-5bc306eb3d85"
+            ],
+            "target_groups": [
+                "ENTERPRISES"
+            ],
+            "life_events": [
+            ],
+            "links": [
+            ],
+            "channels": [
+                {
+                    "id": 2429,
+                    "type": "PRINTABLE_FORM",
+                    "type_string": "Utskrivbar blankett",
+                    "name": "Gör anmälan med pappersblankett",
+                    "information": "Gör anmälan med PDF- eller Word-blankett. Lämna in blanketten och bilagorna per e-post till adressen kymp.terveydensuojelu@hel.fi eller skriv ut blanketten och skicka den per post till:\n\nYmpäristöpalvelut\/ympäristöterveysyksikkö\nPL 58235, 00099\nHelsingin kaupunki",
+                    "provided_languages": [
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": false,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "INTERNET",
+                            "title": "Anmälningsblankett (pdf)",
+                            "url": "https:\/\/www.hel.fi\/static\/liitteet-2019\/Kymp\/asuminen-ja-ymparisto\/ymparistoterveys\/YmpaTsl13_sv.pdf",
+                            "file_format": "PDF"
+                        },
+                        {
+                            "type": "INTERNET",
+                            "title": "Anmälningsblankett (Word)",
+                            "url": "https:\/\/www.hel.fi\/static\/liitteet-2019\/Kymp\/asuminen-ja-ymparisto\/ymparistoterveys\/YmpaTsl13_sv.docx",
+                            "file_format": "WORD"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                },
+                {
+                    "id": 3841,
+                    "type": "ESERVICE",
+                    "type_string": "Elektronisk tjänst",
+                    "name": "Gör en anmälan i e-tjänsten",
+                    "prerequisites": "Kräver identifiering.\n",
+                    "provided_languages": [
+                        "fi",
+                        "sv"
+                    ],
+                    "requires_authentication": true,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": false,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "INTERNET",
+                            "title": "Till Ilppa.fi-tjänsten",
+                            "url": "https:\/\/ilppa.fi\/etusivu",
+                            "file_format": "HTML"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                }
+            ]
+        }
+    },
+    {
         "id": 4862,
         "fi": {
             "id": 4862,
@@ -72960,7 +72960,7 @@
             ],
             "service_id": 10750,
             "type": "APPLICATION",
-            "name": "Tee vedenjakelua koskeva hakemus tai ilmoitus",
+            "name": "Tee vedenjakelun ilmoitus tai hakemus",
             "name_synonyms": "juomavesi, talousvesi",
             "description": "Tee talousvettä koskeva hakemus tai ilmoitus lomakkeella.\n\nTee hakemus talousvettä toimittavalle laitokselle vähintään kolme kuukautta ennen toiminnan aloittamista. Tee olennaista muutosta koskeva hakemus viimeistään 30 vuorokautta ennen toiminnan muuttamista. \n\nKäsittelyaikamme on 30 vuorokautta.",
             "provided_languages": [
