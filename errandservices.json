@@ -3070,7 +3070,7 @@
                     "type": "TELEPHONE",
                     "type_string": "Puhelinpalvelu",
                     "name": "Asioi puhelimitse",
-                    "information": "Käytössämme on takaisinsoittopalvelu. Jos emme voi vastata heti, soitamme sinulle takaisin mahdollisimman pian, yleensä saman päivän aikana.\n\nNeuvomme sinua apuvälineiden huoltoon liittyvissä asioissa ja varaamme apuvälineelle tarvittaessa huoltoajan.",
+                    "information": "Käytössämme on takaisinsoittopalvelu. Jos emme voi vastata heti, soitamme sinulle takaisin mahdollisimman pian, yleensä saman päivän aikana.\n\nAsiakaspalvelu\n\nNeuvomme sinua apuvälineiden huoltoon liittyvissä asioissa ja varaamme apuvälineelle tarvittaessa huoltoajan. \n\nHuollon asiakaspalvelu\n\nNeuvomme sinua apuvälineiden huoltoon liittyvissä asioissa ja varaamme apuvälineelle tarvittaessa huoltoajan.",
                     "availability_summary": "Avoinna ma-ti, to 09-15, ke 10-17, pe 09-14",
                     "phone": " 09 310 47589",
                     "call_charge_info": "pvm\/mpm",
@@ -3098,54 +3098,11 @@
                     ]
                 },
                 {
-                    "id": 4580,
-                    "type": "LOCAL",
-                    "type_string": "Henkilökohtainen palvelu",
-                    "name": "Asioi palvelupisteessä",
-                    "information": "Palvelemme sinua aukioloaikoina vuoronumerolla. Kiireettömin aika palvelupisteessä asiointiin on ennen lounasaikaa. \n\nOta mukaasi henkilökortti tai Kela-kortti henkilöllisyyden varmistamiseksi. Jos asioit toisen puolesta, ota mukaasi hänen allekirjoittamansa valtakirja. Valtakirja voi olla myös vapaamuotoinen.",
-                    "personal_service_street_addr": "Ruosilantie 18",
-                    "personal_service_postal_code": "00390",
-                    "personal_service_city": " Helsinki",
-                    "provided_languages": [
-                    ],
-                    "requires_authentication": false,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": false,
-                    "links": [
-                    ],
-                    "availabilities": [
-                    ]
-                },
-                {
-                    "id": 4581,
-                    "type": "LOCAL",
-                    "type_string": "Henkilökohtainen palvelu",
-                    "name": "Huollon asiakaspalvelu",
-                    "information": "Kiireelliset apuvälineiden käyttöturvallisuuteen liittyvät huollot teemme odottaessa. Jos emme ehdi huoltaa apuvälinettä aukioloaikana, lainaamme sinulle huollon ajaksi korvaavan apuvälineen.",
-                    "provided_languages": [
-                    ],
-                    "requires_authentication": false,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": false,
-                    "links": [
-                    ],
-                    "availabilities": [
-                    ]
-                },
-                {
                     "id": 4582,
                     "type": "ESERVICE",
                     "type_string": "Verkkoasiointi",
-                    "name": "Sähköinen asiointi palse.fi -portaalissa",
-                    "information": "Sähköinen asiointikanava Apuvälinepalveluiden asiakkuudessa oleville.",
+                    "name": "Digitaalinen asiointi palse.fi -portaalissa",
+                    "information": "Digitaalinen asiointikanava palse.fi on tarkoitettu Apuvälinepalveluiden asiakkuudessa oleville. \n\nPalse.fi-portaalissa voit esimerkiksi: \n\n- jatkaa tiettyjen apuvälineiden laina-aikaa\n- tehdä apuvälineen huoltopyynnön\n- tarkastella apuvälinelainojasi.",
                     "provided_languages": [
                         "fi",
                         "sv"
@@ -3224,45 +3181,6 @@
                             "availability_string": "Open Fri 09-14"
                         }
                     ]
-                },
-                {
-                    "id": 4580,
-                    "type": "LOCAL",
-                    "type_string": "Local services",
-                    "personal_service_street_addr": "Ruosilantie 18",
-                    "personal_service_postal_code": "00390",
-                    "personal_service_city": "Helsinki",
-                    "provided_languages": [
-                    ],
-                    "requires_authentication": false,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": false,
-                    "links": [
-                    ],
-                    "availabilities": [
-                    ]
-                },
-                {
-                    "id": 4581,
-                    "type": "LOCAL",
-                    "type_string": "Local services",
-                    "provided_languages": [
-                    ],
-                    "requires_authentication": false,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": false,
-                    "links": [
-                    ],
-                    "availabilities": [
-                    ]
                 }
             ]
         },
@@ -3320,45 +3238,6 @@
                         {
                             "availability_string": "Öppet fre 09-14"
                         }
-                    ]
-                },
-                {
-                    "id": 4580,
-                    "type": "LOCAL",
-                    "type_string": "Lokal service",
-                    "personal_service_street_addr": "Rosasvägen 18",
-                    "personal_service_postal_code": "00390 ",
-                    "personal_service_city": "Helsingfors",
-                    "provided_languages": [
-                    ],
-                    "requires_authentication": false,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": false,
-                    "links": [
-                    ],
-                    "availabilities": [
-                    ]
-                },
-                {
-                    "id": 4581,
-                    "type": "LOCAL",
-                    "type_string": "Lokal service",
-                    "provided_languages": [
-                    ],
-                    "requires_authentication": false,
-                    "saved_to_customer_folder": false,
-                    "e_processing": false,
-                    "e_decision": false,
-                    "payment_enabled": false,
-                    "for_personal_customer": false,
-                    "for_corporate_customer": false,
-                    "links": [
-                    ],
-                    "availabilities": [
                     ]
                 }
             ]
