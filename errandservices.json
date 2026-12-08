@@ -21355,7 +21355,7 @@
             "service_id": 10138,
             "type": "NOTICE",
             "name": "Ilmoita eläinten pidosta ja pitopaikasta Ruokavirastoon",
-            "description": "Voit tehdä ilmoituksen eläinten pidosta ja pitopaikasta Ruokaviraston sähköisessä palvelussa tai täyttämällä lomakkeen.\n\nTäytetyt lomakkeet lähetetään Itä-Uudenmaan maaseutuhallintoon osoitteeseen Bäckasinkuja 1A, 07880 Liljendal tai sähköpostin liitteenä maaseututoimi@loviisa.fi",
+            "description": "Tee ilmoitus eläinten pidosta ja pitopaikasta Ruokaviraston sähköisessä palvelussa tai täyttämällä lomake. Tutustu Eläintenpitäjä- ja pitopaikkarekisterin ohjeisiin.\n",
             "provided_languages": [
                 "en",
                 "fi",
@@ -21374,7 +21374,7 @@
                     "id": 3989,
                     "type": "ESERVICE",
                     "type_string": "Verkkoasiointi",
-                    "name": "Tee ilmoitus Ruokaviraston sähköisessä palvelussa",
+                    "name": "Lue Ruokaviraston ohjeet",
                     "provided_languages": [
                         "en",
                         "fi",
@@ -21390,8 +21390,8 @@
                     "links": [
                         {
                             "type": "INTERNET",
-                            "title": "Siirry Ruokaviraston palveluun",
-                            "url": "https:\/\/epr.ruokavirasto.fi\/"
+                            "title": "Suomi.fi: Eläintenpitäjä- ja pitopaikkarekisterin asiointipalvelu",
+                            "url": "https:\/\/www.suomi.fi\/palvelut\/verkkoasiointi\/elaintenpitaja-ja-pitopaikkarekisterin-asiointipalvelu-ruokavirasto\/b27d9170-3970-46ab-94b0-69b332098b23"
                         }
                     ],
                     "availabilities": [
@@ -21402,7 +21402,6 @@
                     "type": "PRINTABLE_FORM",
                     "type_string": "Tulostettavat lomakkeet",
                     "name": "Tee ilmoitus lomakkeella",
-                    "prerequisites": "Täytetyt lomakkeet lähetetään Itä-Uudenmaan maaseutuhallintoon osoitteeseen Bäckasinkuja 1A, 07880 Liljendal tai sähköpostin liitteenä maaseututoimi@loviisa.fi",
                     "information": "Täytetyt lomakkeet lähetetään Itä-Uudenmaan maaseutuhallintoon osoitteeseen Bäckasinkuja 1A, 07880 Liljendal tai sähköpostin liitteenä maaseututoimi@loviisa.fi",
                     "provided_languages": [
                     ],
@@ -21433,7 +21432,7 @@
             "service_id": 10138,
             "type": "NOTICE",
             "name": "Notify the Finnish Food Authority of animals and their keeping location",
-            "description": "You can submit notifications regarding animal keeping and the keeping location via the Finnish Food Authority's electronic service or by forms.\n\nYou can send the filled out forms to the Eastern Uusimaa Rural Administration by post to the address Bäckasinkuja 1A, 07880 Liljendal, or as email attachments to maaseututoimi@loviisa.fi.",
+            "description": "You can submit notifications regarding animal keeping and the keeping location via the Finnish Food Authority's electronic service or by forms.",
             "provided_languages": [
                 "en",
                 "fi",
@@ -21480,6 +21479,7 @@
                     "type": "PRINTABLE_FORM",
                     "type_string": "Printable form",
                     "name": "Submit the notification by form",
+                    "information": "You can send the filled out forms to the Eastern Uusimaa Rural Administration by post to the address Bäckasinkuja 1A, 07880 Liljendal, or as email attachments to maaseututoimi@loviisa.fi.",
                     "provided_languages": [
                     ],
                     "requires_authentication": false,
@@ -21509,7 +21509,7 @@
             "service_id": 10138,
             "type": "NOTICE",
             "name": "Anmäl djurhållning och djurhållningsplatsen till Livsmedelsverket",
-            "description": "Anmäl djurhållning och djurhållningsplats på Livsmedelsverkets elektroniska tjänst eller på blankett.\n\nIfyllda blanketter skickas till Landsbygdsförvaltningen i östra Nyland på adressen Bäckasgränd 1A, 07880 Liljendal eller per e-post till maaseututoimi@loviisa.fi.",
+            "description": "Anmäl djurhållning och djurhållningsplats på Livsmedelsverkets elektroniska tjänst eller på blankett.\n",
             "provided_languages": [
                 "en",
                 "fi",
@@ -21556,6 +21556,7 @@
                     "type": "PRINTABLE_FORM",
                     "type_string": "Utskrivbar blankett",
                     "name": "Gör anmälan på blankett",
+                    "information": "Ifyllda blanketter skickas till Landsbygdsförvaltningen i östra Nyland på adressen Bäckasgränd 1A, 07880 Liljendal eller per e-post till maaseututoimi@loviisa.fi.",
                     "provided_languages": [
                     ],
                     "requires_authentication": false,
@@ -86018,7 +86019,7 @@
             "service_id": 10891,
             "type": "NOTICE",
             "name": "Ympäristönsuojelulain mukainen rekisteröinti",
-            "description": "Polttonesteiden jakeluasemat, asfalttiasemat, pienet polttolaitokset, kemialliset pesulat, tietyt orgaanisia liuottimia käyttävät laitokset ja betoniasemat on vapautettu ympäristölupamenettelystä, jos ne täyttävät kyseiselle toiminnalle asetuksissa määritetyt vaatimukset. Ympäristöluvan hakemisen sijaan sinun tulee tehdä ilmoitus toiminnan rekisteröimiseksi. Ilmoitus tulee tehdä vähintään 90 vuorokautta ennen toiminnan aloittamista. Voit aloittaa toiminnan, kun olet saanut tiedon, että toiminta on rekisteröity.\n\nLähetä rekisteröinti-ilmoitus Helsingin ympäristöpalveluille Lupapiste-palvelun kautta. \n\nPerimme ilmoituksen käsittelystä ympäristönsuojeluviranomaisen taksan mukaisen maksun.\n",
+            "description": "Polttonesteiden jakeluasemat, asfalttiasemat, pienet polttolaitokset, kemialliset pesulat, tietyt orgaanisia liuottimia käyttävät laitokset ja betoniasemat on vapautettu ympäristölupamenettelystä, jos ne täyttävät kyseiselle toiminnalle asetuksissa määritetyt vaatimukset. Ympäristöluvan hakemisen sijaan sinun tulee tehdä ilmoitus toiminnan rekisteröimiseksi. Ilmoitus tulee tehdä vähintään 30-60 vuorokautta ennen toiminnan aloittamista. Voit aloittaa toiminnan, kun olet saanut tiedon, että toiminta on rekisteröity.\n\nLähetä rekisteröinti-ilmoitus Helsingin ympäristöpalveluille Lupapiste-palvelun kautta. \n\nPerimme ilmoituksen käsittelystä ympäristönsuojeluviranomaisen taksan mukaisen maksun.\n",
             "information": "Voit kysyä lisätietoa ympäristöpalveluista lähettämällä sähköpostia osoitteeseen kymp.ymparistovalvonta@hel.fi.",
             "provided_languages": [
                 "fi",
@@ -86076,7 +86077,7 @@
             "service_id": 10891,
             "type": "NOTICE",
             "name": "Registering in accordance with the Environmental Protection Act",
-            "description": "Fuel distribution stations, asphalt stations, small combustion plants, chemical laundries, plants using certain organic solvents, and concrete stations shall be exempted from the environmental permit procedures if they meet the requirements laid down for their operations in the regulations. Instead of applying for an environmental permit, you should submit a notification to register your operations. The notification must be submitted at least 90 days before starting the operations. You can start your operations when you receive the confirmation that your operations have been registered. Submit a registration notification to the Helsinki Environmental Services via Lupapiste.\n\nWe will charge a fee for processing the application in accordance with the environmental protection authority's valid price list.\n",
+            "description": "Fuel distribution stations, asphalt stations, small combustion plants, chemical laundries, plants using certain organic solvents, and concrete stations shall be exempted from the environmental permit procedures if they meet the requirements laid down for their operations in the regulations. Instead of applying for an environmental permit, you should submit a notification to register your operations. The notification must be submitted at least 30-60 days before starting the operations. You can start your operations when you receive the confirmation that your operations have been registered. Submit a registration notification to the Helsinki Environmental Services via Lupapiste.\n\nWe will charge a fee for processing the application in accordance with the environmental protection authority's valid price list.\n",
             "information": "You can ask the Environmental Services for more information by sending an email to kymp.ymparistovalvonta@hel.fi.",
             "provided_languages": [
                 "fi",
@@ -86129,7 +86130,7 @@
             "service_id": 10891,
             "type": "NOTICE",
             "name": "Registrering enligt miljöskyddslagen",
-            "description": "Bränsledistributionsstationer, asfaltstationer, mindre brännverk, kemiska tvätterier, vissa anläggningar som använder organiska lösningsmedel samt betongstationer är befriade från förfarandet för miljöstånd, om de uppfyller kraven i förordningar som ställs på verksamheten i fråga. I stället för att ansöka om miljötillstånd ska du lämna en anmälan för registrering av verksamheten. Anmälan ska lämnas minst 90 dygn innan verksamheten inleds. Du kan inleda verksamheten när du har meddelats att den registrerats.\n\nLämna anmälan för registrering till Helsingfors miljötjänster via Lupapiste.fi. \n\nVi tar ut en avgift för behandlingen av ansökan, enligt miljöskyddsmyndighetens taxa.\n",
+            "description": "Bränsledistributionsstationer, asfaltstationer, mindre brännverk, kemiska tvätterier, vissa anläggningar som använder organiska lösningsmedel samt betongstationer är befriade från förfarandet för miljöstånd, om de uppfyller kraven i förordningar som ställs på verksamheten i fråga. I stället för att ansöka om miljötillstånd ska du lämna en anmälan för registrering av verksamheten. Anmälan ska lämnas minst 30-60 dygn innan verksamheten inleds. Du kan inleda verksamheten när du har meddelats att den registrerats.\n\nLämna anmälan för registrering till Helsingfors miljötjänster via Lupapiste.fi. \n\nVi tar ut en avgift för behandlingen av ansökan, enligt miljöskyddsmyndighetens taxa.\n",
             "information": "Du kan fråga miljötjänsterna om mer information genom att skicka e-post till adressen kymp.ymparistovalvonta@hel.fi.",
             "provided_languages": [
                 "fi",
