@@ -114846,6 +114846,133 @@
         }
     },
     {
+        "id": 10129,
+        "fi": {
+            "id": 10129,
+            "main_description": false,
+            "service_id": 10880,
+            "title": "Kirjaston lukusalit",
+            "name_synonyms": "hh_kul",
+            "description_short": "Kirjaston lukusali on julkinen, maksuton ja kaikille avoin tila lukemiseen ja rauhalliseen yksintyöskentelyyn. \n",
+            "description_long": "Kirjaston lukusali soveltuu lukemiseen ja rauhalliseen yksintyöskentelyyn. Tilassa on langaton verkko. Lukusali on kaikille avoin tila, jossa voi keskittyä itsenäiseen lukemiseen ja muuhun hiljaiseen työskentelyyn. Lukusalien koko ja kalustus vaihtelee kirjastoittain. Lukusalia ei voi varata.\n",
+            "provided_languages": [
+                "en",
+                "fi",
+                "sv"
+            ],
+            "responsible_depts": [
+                "55ed20a5-6a3a-447c-958c-2b537b9e6ee2"
+            ],
+            "target_groups": [
+                "INDIVIDUALS"
+            ],
+            "life_events": [
+            ],
+            "errand_services": [
+            ],
+            "exact_errand_services": [
+            ],
+            "links": [
+            ],
+            "availabilities": [
+            ],
+            "unit_ids": [
+                8143,
+                8149,
+                8154,
+                8178,
+                8184,
+                8192,
+                8269,
+                8310,
+                8325,
+                51342
+            ]
+        },
+        "en": {
+            "id": 10129,
+            "main_description": false,
+            "service_id": 10880,
+            "title": "Library reading rooms",
+            "description_short": "A library's reading room is a public and free space open to all, suitable for reading and working alone quietly. \n",
+            "description_long": "The room is suitable for reading and working alone quietly. The space is equipped with Wi-Fi. A reading room is an open space where you can focus on reading and working quietly on your own. The size and furnishing of reading rooms varies from library to library. Reading rooms cannot be reserved.\n",
+            "provided_languages": [
+                "en",
+                "fi",
+                "sv"
+            ],
+            "responsible_depts": [
+                "55ed20a5-6a3a-447c-958c-2b537b9e6ee2"
+            ],
+            "target_groups": [
+                "INDIVIDUALS"
+            ],
+            "life_events": [
+            ],
+            "errand_services": [
+            ],
+            "exact_errand_services": [
+            ],
+            "links": [
+            ],
+            "availabilities": [
+            ],
+            "unit_ids": [
+                8143,
+                8149,
+                8154,
+                8178,
+                8184,
+                8192,
+                8269,
+                8310,
+                8325,
+                51342
+            ]
+        },
+        "sv": {
+            "id": 10129,
+            "main_description": false,
+            "service_id": 10880,
+            "title": "Bibliotekets läsesalar",
+            "description_short": "Bibliotekets läsesal är en offentlig, fri och öppen plats för läsning och tyst enskilt arbete. \n",
+            "description_long": "Bibliotekens läsesal lämpar sig för läsning och lugnt självständigt arbete. Ett trådlöst nätverk finns i lokalen. Läsesalen är ett utrymme som är öppet för alla, där du kan fokusera på självständig läsning och annat tyst arbete. Läsesalarnas storlek och inredning varierar med biblioteket. Läsesalen kan inte reserveras.\n",
+            "provided_languages": [
+                "en",
+                "fi",
+                "sv"
+            ],
+            "responsible_depts": [
+                "55ed20a5-6a3a-447c-958c-2b537b9e6ee2"
+            ],
+            "target_groups": [
+                "INDIVIDUALS"
+            ],
+            "life_events": [
+            ],
+            "errand_services": [
+            ],
+            "exact_errand_services": [
+            ],
+            "links": [
+            ],
+            "availabilities": [
+            ],
+            "unit_ids": [
+                8143,
+                8149,
+                8154,
+                8178,
+                8184,
+                8192,
+                8269,
+                8310,
+                8325,
+                51342
+            ]
+        }
+    },
+    {
         "id": 7589,
         "fi": {
             "id": 7589,
@@ -115065,133 +115192,6 @@
                 8369,
                 10037,
                 45317,
-                51342
-            ]
-        }
-    },
-    {
-        "id": 10129,
-        "fi": {
-            "id": 10129,
-            "main_description": false,
-            "service_id": 10880,
-            "title": "Kirjaston lukusalit",
-            "name_synonyms": "hh_kul",
-            "description_short": "Kirjaston lukusali on julkinen, maksuton ja kaikille avoin tila lukemiseen ja rauhalliseen yksintyöskentelyyn. \n",
-            "description_long": "Kirjaston lukusali soveltuu lukemiseen ja rauhalliseen yksintyöskentelyyn. Tilassa on langaton verkko. Lukusali on kaikille avoin tila, jossa voi keskittyä itsenäiseen lukemiseen ja muuhun hiljaiseen työskentelyyn. Lukusalien koko ja kalustus vaihtelee kirjastoittain. Lukusalia ei voi varata.\n",
-            "provided_languages": [
-                "en",
-                "fi",
-                "sv"
-            ],
-            "responsible_depts": [
-                "55ed20a5-6a3a-447c-958c-2b537b9e6ee2"
-            ],
-            "target_groups": [
-                "INDIVIDUALS"
-            ],
-            "life_events": [
-            ],
-            "errand_services": [
-            ],
-            "exact_errand_services": [
-            ],
-            "links": [
-            ],
-            "availabilities": [
-            ],
-            "unit_ids": [
-                8143,
-                8149,
-                8154,
-                8178,
-                8184,
-                8192,
-                8269,
-                8310,
-                8325,
-                51342
-            ]
-        },
-        "en": {
-            "id": 10129,
-            "main_description": false,
-            "service_id": 10880,
-            "title": "Library reading rooms",
-            "description_short": "A library's reading room is a public and free space open to all, suitable for reading and working alone quietly. \n",
-            "description_long": "The room is suitable for reading and working alone quietly. The space is equipped with Wi-Fi. A reading room is an open space where you can focus on reading and working quietly on your own. The size and furnishing of reading rooms varies from library to library. Reading rooms cannot be reserved.\n",
-            "provided_languages": [
-                "en",
-                "fi",
-                "sv"
-            ],
-            "responsible_depts": [
-                "55ed20a5-6a3a-447c-958c-2b537b9e6ee2"
-            ],
-            "target_groups": [
-                "INDIVIDUALS"
-            ],
-            "life_events": [
-            ],
-            "errand_services": [
-            ],
-            "exact_errand_services": [
-            ],
-            "links": [
-            ],
-            "availabilities": [
-            ],
-            "unit_ids": [
-                8143,
-                8149,
-                8154,
-                8178,
-                8184,
-                8192,
-                8269,
-                8310,
-                8325,
-                51342
-            ]
-        },
-        "sv": {
-            "id": 10129,
-            "main_description": false,
-            "service_id": 10880,
-            "title": "Bibliotekets läsesalar",
-            "description_short": "Bibliotekets läsesal är en offentlig, fri och öppen plats för läsning och tyst enskilt arbete. \n",
-            "description_long": "Bibliotekens läsesal lämpar sig för läsning och lugnt självständigt arbete. Ett trådlöst nätverk finns i lokalen. Läsesalen är ett utrymme som är öppet för alla, där du kan fokusera på självständig läsning och annat tyst arbete. Läsesalarnas storlek och inredning varierar med biblioteket. Läsesalen kan inte reserveras.\n",
-            "provided_languages": [
-                "en",
-                "fi",
-                "sv"
-            ],
-            "responsible_depts": [
-                "55ed20a5-6a3a-447c-958c-2b537b9e6ee2"
-            ],
-            "target_groups": [
-                "INDIVIDUALS"
-            ],
-            "life_events": [
-            ],
-            "errand_services": [
-            ],
-            "exact_errand_services": [
-            ],
-            "links": [
-            ],
-            "availabilities": [
-            ],
-            "unit_ids": [
-                8143,
-                8149,
-                8154,
-                8178,
-                8184,
-                8192,
-                8269,
-                8310,
-                8325,
                 51342
             ]
         }
@@ -118836,10 +118836,10 @@
             "id": 5116,
             "main_description": false,
             "service_id": 10891,
-            "title": "Ilmoitus melusta tai muusta ympäristöhaitasta",
+            "title": "Ilmoita melusta tai muusta ympäristöhaitasta",
             "name_synonyms": "ympäristöhaitta, viihtyisyyshaitta, terveyshaitta, valitus, roskaantuminen, savu, melu, pöly, ilmanlaatu, haittailmoitus",
-            "description_short": "Voit ilmoittaa ympäristöhaitasta Helsingin ympäristövalvontaan, jos yhteydenotto haitan aiheuttajaan ei korjaa tilannetta.",
-            "description_long": "Jos havaitset ympäristöhaittaa aiheuttavaa toimintaa tai ympäristön pilaantumista, sinun kannattaa olla yhteydessä suoraan haitan aiheuttajaan tai tahoon, jonka alueella haittaa esiintyy. Esimerkiksi pölyävästä tai meluavasta työmaasta kannattaa antaa palautetta suoraan työmaalle tai taloyhtiön roskaisesta pihasta kyseiselle taloyhtiölle.\n \nJos yhteydenotto haitan aiheuttajaan ei korjaa tilannetta, voit ilmoittaa ympäristöhaitasta kaupungille palautelomakkeella. \n\nIlmoitus voi koskea esimerkiksi\n- melua\n- päästöä vesistöön tai maahan\n- savuhaittaa\n- rakennustyömaan pölyä\n- roskaantumista.\n\nKirjaa haittailmoitukseen seuraavat tiedot:\n- ilmoituksen tekijän nimi ja yhteystiedot\n- haitan aiheutumispaikka\n- kuvaus haitasta ja sen mahdollisesta aiheuttajasta\n- mitä toimenpiteitä asiassa pyydetään\n- mille muille tahoille asiasta on ilmoitettu.\n\nMitä tarkemmat tiedot annat haittailmoituksessa, sitä varmemmin saamme asian selvitettyä. Jos mahdollista, liitä mukaan valokuvia tai äänitallenne haitasta. Ympäristövalvonnassa emme yleensä selvitä nimettömiä ilmoituksia. Jos tiedot ovat riittämättömät eikä ilmoituksessa ole lähettäjän yhteystietoja lisätietojen kysymistä varten, emme voi aloittaa asian selvittämistä. \n\nJos ilmoituksesi edellyttää ympäristönsuojeluviranomaisen käsittelyä, asia käsitellään ympäristövalvonnassa. Jos ilmoitus koskee kaupungin omaa toimintaa, esimerkiksi kunnossapitoa, ohjaamme ilmoituksen sille kaupungin yksikölle, joka vastaa toiminnasta. \n\nKäsittelemme ympäristövalvontaan tulevat ilmoitukset pääsääntöisesti saapumisjärjestyksessä ja harkitsemme käsittelytarpeen aina tapauskohtaisesti. Ilmeisen perusteettomasta ilmoituksesta voimme periä ympäristönsuojelunviranomaisen taksan mukaisen maksun.\n",
+            "description_short": "Ilmoita meille kokemastasi melusta tai muusta ympäristöhaitasta, jos yhteydenotto haitan aiheuttajaan ei korjaa tilannetta. Lue, miten toimit, jos havaitset ympäristövahingon tai ympäristörikoksen.",
+            "description_long": "Ilmoita ympäristöhaitasta kaupungille, jos yhteydenotto haitan aiheuttajaan ei korjaa tilannetta. Haittailmoitus voi koskea esimerkiksi melua, pölyä, roskaantumista, savuhaittaa tai päästöjä vesistöön. \n\nKirjaa haittailmoitukseen seuraavat tiedot: \n\n- ilmoituksen tekijän nimi ja yhteystiedot\n- haitan aiheutumispaikka\n- kuvaus haitasta ja sen mahdollisesta aiheuttajasta\n- valokuvia tai äänitallenne haitasta, jos mahdollista\n- mitä toimenpiteitä asiassa pyydetään\n- mille muille tahoille asiasta on ilmoitettu. \n\nMitä tarkemmat tiedot annat haittailmoituksessa, sitä varmemmin saamme asian selvitettyä. \n\nYmpäristövalvonnassa emme yleensä selvitä nimettömiä ilmoituksia. Jos tiedot ovat riittämättömät eikä ilmoituksessa ole lähettäjän yhteystietoja lisätietojen kysymistä varten, emme voi aloittaa asian selvittämistä.",
             "provided_languages": [
                 "en",
                 "fi",
