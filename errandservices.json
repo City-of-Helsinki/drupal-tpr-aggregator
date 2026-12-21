@@ -72497,8 +72497,8 @@
             ],
             "service_id": 10098,
             "type": "NOTICE",
-            "name": "Submit a notification of operations under the Health Protection Act",
-            "description": "Submit a notification of an activity under the Health Protection Act using the Ilppa.fi notification service or the form.",
+            "name": "Submit health protection notification",
+            "description": "Submit a notification of operations under the Health Protection Act using the environmental healthcare's Ilppa.fi notification service or the form.\n\nIn your notification, please provide details of your activities and the premises in use. Remember to list all the services offered under the section 'Description of operations'. When submitting a change notification, please state as precisely as possible what changes will be made to your operations or premises. We recommend that you submit your notification online. When you submit a notification via the Ilppa service, you will later be able to view the details you have provided in the service. \n\n We will process your notification within a week. \n",
             "processing_time": "Processing time is 7 days.",
             "provided_languages": [
                 "en",
@@ -72520,8 +72520,8 @@
                     "id": 2429,
                     "type": "PRINTABLE_FORM",
                     "type_string": "Printable form",
-                    "name": "Submit a notification using the form",
-                    "information": "Submit a notification using a PDF or Word form. Please send the form and its attachments by email to kymp.terveydensuojelu@hel.fi or print out the form and send it by post:\n\nYmpäristöpalvelut\/ympäristöterveysyksikkö\nPL 58235, 00099\nHelsingin kaupunki",
+                    "name": "Submit a notification regarding your activities by email or post",
+                    "information": "If you are unable to submit your notification via the Ilppa service, you can fill out a PDF or Word form. Send the completed form and attachments by email to kymp.terveydensuojelu@hel.fi or print out the form and send it by post to the following address:\n\nEnvironmental Services\/Environmental Health Unit \nPO Box 58235, 00099 \nCity of Helsinki",
                     "provided_languages": [
                     ],
                     "requires_authentication": false,
@@ -72534,12 +72534,12 @@
                     "links": [
                         {
                             "type": "FORM",
-                            "title": "Notification in accordance with the Health Protection Act (PDF)",
+                            "title": "Notification: Operations under the Health Protection Act (PDF)",
                             "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/tsl_lomakkeet\/ympatsl13-en.pdf"
                         },
                         {
                             "type": "FORM",
-                            "title": "Notification in accordance with the Health Protection Act (Word)",
+                            "title": "Notification: Operations under the Health Protection Act (Word)",
                             "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/tsl_lomakkeet\/ympatsl13-en.doc"
                         }
                     ],
@@ -72585,7 +72585,7 @@
             "service_id": 10098,
             "type": "NOTICE",
             "name": "Anmäl verksamhet i enlighet med hälsoskyddslagen",
-            "description": "Anmäl verksamhet i enlighet med hälsoskyddslagen i anmälningstjänsten Ilppa.fi eller med en blankett.",
+            "description": "Anmäl verksamhet som omfattas av hälsoskyddslagen via miljöhälsovårdens anmälningstjänst Ilppa eller med en blankett. \n\nBerätta i anmälan om din verksamhet och lokalerna som används. Det är viktigt att du listar alla tjänster som erbjuds under rubriken \"beskrivning av verksamheten\". Berätta så noggrant som möjligt om vad som förändras i verksamheten eller lokalerna när du gör ändringsansökan. Vi rekommenderar att du gör anmälan elektroniskt. När du gör anmälan i Ilppa kan du senare granska de uppgifter du har angett i tjänsten. \n\nVi handlägger anmälan inom en vecka.",
             "processing_time": "Tid för handläggningen är 7 dygn.",
             "provided_languages": [
                 "en",
@@ -72607,8 +72607,8 @@
                     "id": 2429,
                     "type": "PRINTABLE_FORM",
                     "type_string": "Utskrivbar blankett",
-                    "name": "Gör anmälan med pappersblankett",
-                    "information": "Gör anmälan med PDF- eller Word-blankett. Lämna in blanketten och bilagorna per e-post till adressen kymp.terveydensuojelu@hel.fi eller skriv ut blanketten och skicka den per post till:\n\nYmpäristöpalvelut\/ympäristöterveysyksikkö\nPL 58235, 00099\nHelsingin kaupunki",
+                    "name": "Anmäl verksamheten via e-post eller per post",
+                    "information": "Om du inte kan göra anmälan via Ilppa, fyll i blanketten i PDF- eller Word-format. Skicka den jämte bilagor till kymp.terveydensuojelu@hel.fi eller skriv ut blanketten och skicka den per post till: \n\nMiljötjänster\/enheten för miljöhälsa \nPB 58235, 00099 \nHelsingfors stad",
                     "provided_languages": [
                     ],
                     "requires_authentication": false,
@@ -72621,13 +72621,13 @@
                     "links": [
                         {
                             "type": "FORM",
-                            "title": "Anmälningsblankett (pdf)",
+                            "title": "Anmälan: Verksamhet i enlighet med hälsoskyddslagen (pdf)",
                             "url": "https:\/\/www.hel.fi\/static\/liitteet-2019\/Kymp\/asuminen-ja-ymparisto\/ymparistoterveys\/YmpaTsl13_sv.pdf",
                             "file_format": "PDF"
                         },
                         {
                             "type": "FORM",
-                            "title": "Anmälningsblankett (Word)",
+                            "title": "Anmälan: Verksamhet i enlighet med hälsoskyddslagen (Word)",
                             "url": "https:\/\/www.hel.fi\/static\/liitteet-2019\/Kymp\/asuminen-ja-ymparisto\/ymparistoterveys\/YmpaTsl13_sv.docx",
                             "file_format": "WORD"
                         }
@@ -72922,10 +72922,8 @@
             ],
             "service_id": 10750,
             "type": "APPLICATION",
-            "name": "Submit a water distribution application or notification",
-            "description": "Notifications and applications concerning water distribution or water cooperatives must be submitted to the supervision of domestic water in Helsinki via the Ilppa e-service or on a separate form. The handling of the notification or application is subject to a fee, as specified in the table of rates.",
-            "processing_time": "Processing time is 30 days.",
-            "information": "If you are unable to submit the application in the Ilppa service, fill in the PDF or Word form and send it by e-mail to kymp.talousvesivalvonta@hel.fi\nYou can also print out the notification form and send it by post to\nCity of Helsinki, Registrar's Office \/ Environmental Services \/ Food Safety Unit\nP.O. Box 10\n00099 CITY OF HELSINKI\n",
+            "name": "Submit a notification or application for water supply",
+            "description": "Submit a notification regarding household water using a form. \n\nSubmit an application to the organisation responsible for supplying household water at least three months before commencing operations. With regard to essential changes to operations, please submit the application no later than 30 days before the change takes effect.",
             "provided_languages": [
                 "en",
                 "fi",
@@ -72941,19 +72939,14 @@
             "life_events": [
             ],
             "links": [
-                {
-                    "type": "INTERNET",
-                    "title": "Table of rates",
-                    "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/ymparistoterveydenhuollon-taksa-en.pdf",
-                    "file_format": "PDF"
-                }
             ],
             "channels": [
                 {
                     "id": 2866,
                     "type": "PRINTABLE_FORM",
                     "type_string": "Printable form",
-                    "name": "Forms",
+                    "name": "Submit a notification or application for water supply",
+                    "information": "Submit your application or notification using the PDF or Word form. Please send it by email to kymp.talousvesivalvonta@hel.fi or print out the form and send it by post: \n\nCity of Helsinki Register Office \/ Environmental Services \/ Food Safety Unit \nP.O. Box 10, 00099 City of Helsinki",
                     "provided_languages": [
                     ],
                     "requires_authentication": false,
@@ -72964,6 +72957,24 @@
                     "for_personal_customer": false,
                     "for_corporate_customer": true,
                     "links": [
+                        {
+                            "type": "INTERNET",
+                            "title": "Notification for water supply in public or commercial activities (Word, in Finnish)",
+                            "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/el_lomakkeet\/Tapahtuman_vesijarjestelyt.docx",
+                            "file_format": "WORD"
+                        },
+                        {
+                            "type": "INTERNET",
+                            "title": "Application for water plants (PDF, in Finnish)",
+                            "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/el_lomakkeet\/Vesihuoltolaitoshakemus.pdf",
+                            "file_format": "PDF"
+                        },
+                        {
+                            "type": "FORM",
+                            "title": "Application for water plants (Word, in Finnish)",
+                            "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/el_lomakkeet\/Vesihuoltolaitoshakemus.doc",
+                            "file_format": "WORD"
+                        }
                     ],
                     "availabilities": [
                     ]
@@ -72977,10 +72988,9 @@
             ],
             "service_id": 10750,
             "type": "APPLICATION",
-            "name": "Lämna en ansökan eller anmälan om vattendistribution",
-            "description": "Anmälningar och ansökningar om vattendistribution eller vattenandelslag ska lämnas in till Helsingfors tillsyn över hushållsvatten via e-tjänsten Ilppa eller på en separat blankett. För handläggning av anmälan eller ansökan debiteras en avgift enligt prislistan.",
+            "name": "Gör en anmälan eller ansökan om vattendistribution",
+            "description": "Gör en ansökan eller anmälan om hushållsvatten med en blankett. \n\nLämna in en ansökan till den anläggning som levererar hushållsvatten minst tre månader innan verksamheten inleds. Lämna in en ansökan om väsentlig ändring senast 30 dygn innan verksamheten ändras.",
             "processing_time": "Tid för handläggning är 30 dygn.",
-            "information": "Om du inte kan fylla i ansökan i Ilppa-tjänsten, fyll i pdf- eller Word-blanketten och skicka den per e-post till tillsynen av hushållsvatten kymp.talousvesivalvonta@hel.fi.\nDu kan också skriva ut blanketten och skicka den per post till adressen\nHelsingfors stads registratorskontor \/ miljötjänster \/ livsmedelssäkerhetsenheten\nPB 10\n00099 HELSINGFORS STAD\n",
             "provided_languages": [
                 "en",
                 "fi",
@@ -72996,19 +73006,14 @@
             "life_events": [
             ],
             "links": [
-                {
-                    "type": "INTERNET",
-                    "title": "Prislistan (pdf, på finska)",
-                    "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/ymparistoterveydenhuollon-taksa.pdf",
-                    "file_format": "PDF"
-                }
             ],
             "channels": [
                 {
                     "id": 2866,
                     "type": "PRINTABLE_FORM",
                     "type_string": "Utskrivbar blankett",
-                    "name": "Blanketter",
+                    "name": "Fyll i blanketten",
+                    "information": "Gör ansökan eller anmälan på blanketten i PDF- eller Word-format. Skicka den via e-post till kymp.talousvesivalvonta@hel.fi eller skriv ut blanketten och skicka den per post till: \n\nHelsingfors stads registratorskontor\/miljötjänster\/enheten för livsmedelssäkerhet \nPB 10, 00099 Helsingfors stad.",
                     "provided_languages": [
                     ],
                     "requires_authentication": false,
@@ -73021,7 +73026,7 @@
                     "links": [
                         {
                             "type": "INTERNET",
-                            "title": "Ansökan om vattentjänstverk (pdf. på finska)",
+                            "title": "Ansökan om vattentjänstverk (pdf, på finska)",
                             "url": "https:\/\/www.hel.fi\/static\/ymk\/lomakkeet\/el_lomakkeet\/Vesihuoltolaitoshakemus.pdf",
                             "file_format": "PDF"
                         },
