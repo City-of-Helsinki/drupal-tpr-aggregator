@@ -67348,7 +67348,7 @@
                     "id": 4597,
                     "type": "PRINTABLE_FORM",
                     "type_string": "Tulostettavat lomakkeet",
-                    "name": "Asemakaava-aloite",
+                    "name": "Tee asemakaava-aloite",
                     "provided_languages": [
                     ],
                     "requires_authentication": false,
@@ -67364,6 +67364,12 @@
                             "title": "Asemakaava-aloite (pdf)",
                             "url": "https:\/\/www.hel.fi\/static\/kymp\/rakentamisen-luvat\/lomakkeet\/aloite-asemakaavan-laatimiseksi.pdf",
                             "file_format": "PDF"
+                        },
+                        {
+                            "type": "INTERNET",
+                            "title": "Katso kirjaamon yhteystiedot",
+                            "url": "https:\/\/www.hel.fi\/fi\/paatoksenteko-ja-hallinto\/ota-yhteytta-helsingin-kaupunkiin\/kirjaamo",
+                            "file_format": "HTML"
                         }
                     ],
                     "availabilities": [
@@ -67399,7 +67405,7 @@
                     "id": 4597,
                     "type": "PRINTABLE_FORM",
                     "type_string": "Printable form",
-                    "name": "Detailed plan initiative",
+                    "name": "Submit a detailed plan proposal",
                     "provided_languages": [
                     ],
                     "requires_authentication": false,
@@ -67410,6 +67416,18 @@
                     "for_personal_customer": true,
                     "for_corporate_customer": true,
                     "links": [
+                        {
+                            "type": "INTERNET",
+                            "title": "Detailed plan proposal (PDF, in Finnish)",
+                            "url": "https:\/\/www.hel.fi\/static\/liitteet\/kaupunkiymparisto\/palvelut-lomakkeet\/asemakaavan-muutoshakemus-hki.pdf",
+                            "file_format": "PDF"
+                        },
+                        {
+                            "type": "INTERNET",
+                            "title": "Contact details of the Register Office",
+                            "url": "https:\/\/www.hel.fi\/en\/decision-making\/contact-the-city-of-helsinki\/register-office",
+                            "file_format": "HTML"
+                        }
                     ],
                     "availabilities": [
                     ]
@@ -67444,7 +67462,7 @@
                     "id": 4597,
                     "type": "PRINTABLE_FORM",
                     "type_string": "Utskrivbar blankett",
-                    "name": "Detaljplaneinitiativ",
+                    "name": "Lämna in ett detaljplaneinitiativ",
                     "provided_languages": [
                     ],
                     "requires_authentication": false,
@@ -67460,6 +67478,12 @@
                             "title": "Detaljplaneinitiativ (pdf, på finska)",
                             "url": "https:\/\/www.hel.fi\/static\/kymp\/rakentamisen-luvat\/lomakkeet\/aloite-asemakaavan-laatimiseksi.pdf",
                             "file_format": "PDF"
+                        },
+                        {
+                            "type": "INTERNET",
+                            "title": "Registratorskontorets kontaktuppgifter",
+                            "url": "https:\/\/www.hel.fi\/sv\/beslutsfattande-och-forvaltning\/kontakta-helsingfors-stad\/registratorskontor",
+                            "file_format": "HTML"
                         }
                     ],
                     "availabilities": [
