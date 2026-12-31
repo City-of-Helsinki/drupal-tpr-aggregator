@@ -7114,7 +7114,6 @@
         "fi": {
             "id": 1564,
             "exact_descriptions": [
-                3544
             ],
             "service_id": 10271,
             "type": "APPLICATION",
@@ -7164,7 +7163,6 @@
         "en": {
             "id": 1564,
             "exact_descriptions": [
-                3544
             ],
             "service_id": 10271,
             "type": "APPLICATION",
@@ -7214,7 +7212,6 @@
         "sv": {
             "id": 1564,
             "exact_descriptions": [
-                3544
             ],
             "service_id": 10271,
             "type": "APPLICATION",
@@ -23159,7 +23156,7 @@
             "service_id": 10891,
             "type": "NOTICE",
             "name": "Ilmoita ympäristöhaitasta",
-            "description": "Ilmoita ympäristöhaitasta palautelomakkeella. Huomioithan, että palautteen kulku ympäristövalvontaan voi kestää muutaman päivän. Jos haitta edellyttää nopeampaa reagointia, älä käytä palautelomaketta, vaan lähetä sähköpostia osoitteeseen kymp.ymparistovalvonta@hel.fi.\n",
+            "description": "Ilmoita ympäristöhaitasta palautelomakkeella. Huomioithan, että palautteen kulku ympäristövalvontaan voi kestää muutaman päivän. Jos haitta edellyttää nopeampaa reagointia, älä käytä palautelomaketta, vaan lähetä sähköpostia osoitteeseen kymp.ymparistovalvonta@hel.fi. Jos ympäristöhaitta koskee pienvesiä tai merta, lähetä sähköposti osoitteeseen kymp.vesiensuojelu@hel.fi. \n",
             "provided_languages": [
                 "en",
                 "fi",
@@ -23213,7 +23210,7 @@
             "service_id": 10891,
             "type": "NOTICE",
             "name": "Report environmental damage",
-            "description": "Please use the feedback form to report an environmental hazard. Please note that it may take a few days for feedback to reach the Environmental Monitoring and Supervision Unit. If the hazard requires a faster response, do not use the feedback form, but instead send an email to kymp.ymparistovalvonta@hel.fi.",
+            "description": "Please use the feedback form to report an environmental hazard. Please note that it may take a few days for feedback to reach the Environmental Monitoring and Supervision Unit. If the hazard requires a faster response, do not use the feedback form, but instead send an email to kymp.ymparistovalvonta@hel.fi.If the environmental hazard concerns small water bodies or the sea, send an email to kymp.vesiensuojelu@hel.fi.",
             "provided_languages": [
                 "en",
                 "fi",
@@ -23277,7 +23274,7 @@
             "service_id": 10891,
             "type": "NOTICE",
             "name": "Rapportera en miljöolägenhet",
-            "description": "Du kan anmäla om miljöolägenheter med responsblanketten. Beakta att det kan ta några dagar innan responsen når miljötillsynen. Använd inte responsblanketten om olägenheten behöver snabba åtgärder. Skicka e-post till adressen kymp.ymparistovalvonta@hel.fi.",
+            "description": "Du kan anmäla om miljöolägenheter med responsblanketten. Beakta att det kan ta några dagar innan responsen når miljötillsynen. Använd inte responsblanketten om olägenheten behöver snabba åtgärder. Skicka e-post till adressen kymp.ymparistovalvonta@hel.fi. Om miljöolägenheten gäller småvatten eller havet, skicka e-post till kymp.vesiensuojelu@hel.fi.",
             "information": "Observera att anmälningar i regel är offentliga handlingar och att anmälarens uppgifter lagras i miljötjänsternas databas, om anmälan behandlas av miljötjänsterna.",
             "provided_languages": [
                 "en",
@@ -54987,6 +54984,174 @@
         }
     },
     {
+        "id": 5934,
+        "fi": {
+            "id": 5934,
+            "exact_descriptions": [
+                3544
+            ],
+            "service_id": 10271,
+            "type": "ADVICE",
+            "name": "Ota yhteyttä asemakaavoittajaan",
+            "description": "Ole yhteydessä alueen asemakaavoittajaan mahdollisimman varhaisessa vaiheessa ennen kaava-aloitteen jättämistä. Kaavoittaja auttaa sinua selvittämään, onko asemakaavamuutos tarpeen. Hän myös neuvoo hakemuksen laatimisessa, jotta asia edistyisi mahdollisimman sujuvasti.",
+            "provided_languages": [
+                "fi",
+                "sv"
+            ],
+            "responsible_depts": [
+                "85080572-9a95-4a18-be6b-5bc306eb3d85"
+            ],
+            "target_groups": [
+                "ENTERPRISES",
+                "INDIVIDUALS"
+            ],
+            "life_events": [
+            ],
+            "links": [
+            ],
+            "channels": [
+                {
+                    "id": 4596,
+                    "type": "WEBPAGE",
+                    "type_string": "Verkkosivu",
+                    "name": "Asemakaavoittajien yhteystiedot",
+                    "provided_languages": [
+                        "en",
+                        "fi",
+                        "sv"
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": true,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "INTERNET",
+                            "title": "Katso asemakaavoittajien yhteystiedot karttapalvelusta ",
+                            "url": "https:\/\/kartta.hel.fi\/?link=drtU1D",
+                            "file_format": "HTML"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "id": 5934,
+            "exact_descriptions": [
+                3544
+            ],
+            "service_id": 10271,
+            "type": "ADVICE",
+            "name": "Contact the area planner",
+            "description": "Please contact the area planner responsible for the area as early as possible before submitting a plan proposal. The area planner will help you determine whether an amendment to the detailed plan is necessary. They will also provide advice on creating the application to ensure that the process runs as smoothly as possible.",
+            "provided_languages": [
+                "fi",
+                "sv"
+            ],
+            "responsible_depts": [
+                "85080572-9a95-4a18-be6b-5bc306eb3d85"
+            ],
+            "target_groups": [
+                "ENTERPRISES",
+                "INDIVIDUALS"
+            ],
+            "life_events": [
+            ],
+            "links": [
+            ],
+            "channels": [
+                {
+                    "id": 4596,
+                    "type": "WEBPAGE",
+                    "type_string": "Webpage",
+                    "name": "Contact details of area planners",
+                    "provided_languages": [
+                        "en",
+                        "fi",
+                        "sv"
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": true,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "INTERNET",
+                            "title": "View the contact details of area planners in the map service",
+                            "url": "https:\/\/kartta.hel.fi\/?link=drtU1D",
+                            "file_format": "HTML"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                }
+            ]
+        },
+        "sv": {
+            "id": 5934,
+            "exact_descriptions": [
+                3544
+            ],
+            "service_id": 10271,
+            "type": "ADVICE",
+            "name": "Kontakta detaljplanläggaren",
+            "description": "Kontakta områdets detaljplanläggare i ett så tidigt skede som möjligt innan du lämnar in planinitiativet. Planläggaren hjälper dig att utreda om det behövs en detaljplaneändring. Hen ger dig också råd om hur du utformar ansökan, så att ärendet ska gå så smidigt som möjligt.",
+            "provided_languages": [
+                "fi",
+                "sv"
+            ],
+            "responsible_depts": [
+                "85080572-9a95-4a18-be6b-5bc306eb3d85"
+            ],
+            "target_groups": [
+                "ENTERPRISES",
+                "INDIVIDUALS"
+            ],
+            "life_events": [
+            ],
+            "links": [
+            ],
+            "channels": [
+                {
+                    "id": 4596,
+                    "type": "WEBPAGE",
+                    "type_string": "Webbsida",
+                    "name": "Kontaktuppgifterna till detaljplanläggarna",
+                    "provided_languages": [
+                        "en",
+                        "fi",
+                        "sv"
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": true,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "INTERNET",
+                            "title": "Se kontaktuppgifterna till detaljplanläggarna i karttjänsten",
+                            "url": "https:\/\/kartta.hel.fi\/?link=drtU1D",
+                            "file_format": "HTML"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                }
+            ]
+        }
+    },
+    {
         "id": 5147,
         "fi": {
             "id": 5147,
@@ -67152,6 +67317,156 @@
         ],
         "sv": [
         ]
+    },
+    {
+        "id": 5935,
+        "fi": {
+            "id": 5935,
+            "exact_descriptions": [
+                3544
+            ],
+            "service_id": 10271,
+            "type": "APPLICATION",
+            "name": "Tee asemakaava-aloite",
+            "description": "Jos kaavoittaja on neuvonut sinua tekemään asemakaava-aloitteen, laadi aloite oheisella lomakkeella ja lähetä se kaupungin kirjaamoon. Lue ohjeet aloitteen tekemiseen alempaa tältä sivulta. Keskustele hakemuksen sisällöstä aina kaavoittajan kanssa ennen sen lähettämistä.",
+            "provided_languages": [
+                "fi"
+            ],
+            "responsible_depts": [
+                "85080572-9a95-4a18-be6b-5bc306eb3d85"
+            ],
+            "target_groups": [
+                "ENTERPRISES",
+                "INDIVIDUALS"
+            ],
+            "life_events": [
+            ],
+            "links": [
+            ],
+            "channels": [
+                {
+                    "id": 4597,
+                    "type": "PRINTABLE_FORM",
+                    "type_string": "Tulostettavat lomakkeet",
+                    "name": "Asemakaava-aloite",
+                    "provided_languages": [
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": true,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "FORM",
+                            "title": "Asemakaava-aloite (pdf)",
+                            "url": "https:\/\/www.hel.fi\/static\/kymp\/rakentamisen-luvat\/lomakkeet\/aloite-asemakaavan-laatimiseksi.pdf",
+                            "file_format": "PDF"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "id": 5935,
+            "exact_descriptions": [
+                3544
+            ],
+            "service_id": 10271,
+            "type": "APPLICATION",
+            "name": "Submit a detailed plan initiative",
+            "description": "If the area planner has advised you to submit a detailed plan initiative, please create your initiative by using the form provided and send it to the City of Helsinki Register Office. Read the instructions on how to create an initiative further down this page. Always discuss the content of your application with the area planner before submitting it.",
+            "provided_languages": [
+                "fi"
+            ],
+            "responsible_depts": [
+                "85080572-9a95-4a18-be6b-5bc306eb3d85"
+            ],
+            "target_groups": [
+                "ENTERPRISES",
+                "INDIVIDUALS"
+            ],
+            "life_events": [
+            ],
+            "links": [
+            ],
+            "channels": [
+                {
+                    "id": 4597,
+                    "type": "PRINTABLE_FORM",
+                    "type_string": "Printable form",
+                    "name": "Detailed plan initiative",
+                    "provided_languages": [
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": true,
+                    "for_corporate_customer": true,
+                    "links": [
+                    ],
+                    "availabilities": [
+                    ]
+                }
+            ]
+        },
+        "sv": {
+            "id": 5935,
+            "exact_descriptions": [
+                3544
+            ],
+            "service_id": 10271,
+            "type": "APPLICATION",
+            "name": "Lämna in ett detaljplaneinitiativ",
+            "description": "Om detaljplanläggaren instruerar dig att lämna in ett detaljplaneinitiativ, utarbeta det med den bifogade blanketten och skicka initiativet till stadens registratorskontor. Läs anvisningarna för hur man lämnar in ett initiativ längre ner på denna sida. Diskutera alltid innehållet i ansökan med planläggaren innan du skickar in den.",
+            "provided_languages": [
+                "fi"
+            ],
+            "responsible_depts": [
+                "85080572-9a95-4a18-be6b-5bc306eb3d85"
+            ],
+            "target_groups": [
+                "ENTERPRISES",
+                "INDIVIDUALS"
+            ],
+            "life_events": [
+            ],
+            "links": [
+            ],
+            "channels": [
+                {
+                    "id": 4597,
+                    "type": "PRINTABLE_FORM",
+                    "type_string": "Utskrivbar blankett",
+                    "name": "Detaljplaneinitiativ",
+                    "provided_languages": [
+                    ],
+                    "requires_authentication": false,
+                    "saved_to_customer_folder": false,
+                    "e_processing": false,
+                    "e_decision": false,
+                    "payment_enabled": false,
+                    "for_personal_customer": true,
+                    "for_corporate_customer": true,
+                    "links": [
+                        {
+                            "type": "FORM",
+                            "title": "Detaljplaneinitiativ (pdf, på finska)",
+                            "url": "https:\/\/www.hel.fi\/static\/kymp\/rakentamisen-luvat\/lomakkeet\/aloite-asemakaavan-laatimiseksi.pdf",
+                            "file_format": "PDF"
+                        }
+                    ],
+                    "availabilities": [
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": 5440,
